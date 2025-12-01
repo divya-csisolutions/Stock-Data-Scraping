@@ -1,0 +1,1485 @@
+2025-11-28 15:55:40,783 - INFO - ==================================================
+2025-11-28 15:55:40,783 - INFO - Starting ShareSansar Scraper
+2025-11-28 15:55:40,783 - INFO - ==================================================
+2025-11-28 15:55:40,897 - INFO - Successfully connected to PostgreSQL database
+2025-11-28 15:55:40,897 - INFO - Attempting to scrape with requests/BeautifulSoup...
+2025-11-28 15:55:40,897 - INFO - Fetching page (attempt 1/3)
+2025-11-28 15:55:43,080 - INFO - Page fetched successfully
+2025-11-28 15:55:43,100 - INFO - Found 0 data rows
+2025-11-28 15:55:43,101 - INFO - Successfully parsed 0 records
+2025-11-28 15:55:43,101 - INFO - Basic scraper returned no data. Trying Selenium...
+2025-11-28 15:55:43,101 - ERROR - Unexpected error: No module named 'selenium'
+2025-11-28 15:55:43,103 - INFO - Database connection closed
+2025-11-28 17:52:14,611 - INFO - ==================================================
+2025-11-28 17:52:14,611 - INFO - Starting ShareSansar Scraper
+2025-11-28 17:52:14,611 - INFO - ==================================================
+2025-11-28 17:52:14,743 - INFO - Successfully connected to PostgreSQL database
+2025-11-28 17:52:14,743 - INFO - Attempting to scrape with requests/BeautifulSoup...
+2025-11-28 17:52:14,744 - INFO - Fetching page (attempt 1/3)
+2025-11-28 17:52:16,698 - INFO - Page fetched successfully
+2025-11-28 17:52:16,722 - INFO - Found 0 data rows
+2025-11-28 17:52:16,722 - INFO - Successfully parsed 0 records
+2025-11-28 17:52:16,723 - INFO - Basic scraper returned no data. Trying Selenium...
+2025-11-28 17:52:16,810 - INFO - ====== WebDriver manager ======
+2025-11-28 17:52:17,944 - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-28 17:52:18,333 - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-28 17:52:18,704 - INFO - There is no [win64] chromedriver "142.0.7444.175" for browser google-chrome "142.0.7444" in cache
+2025-11-28 17:52:18,705 - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-28 17:52:19,572 - INFO - WebDriver version 142.0.7444.175 selected
+2025-11-28 17:52:19,577 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/142.0.7444.175/win32/chromedriver-win32.zip
+2025-11-28 17:52:19,577 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/142.0.7444.175/win32/chromedriver-win32.zip
+2025-11-28 17:52:19,924 - INFO - Driver downloading response is 200
+2025-11-28 17:52:21,594 - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-28 17:52:22,030 - INFO - Driver has been saved in cache [C:\Users\newin\.wdm\drivers\chromedriver\win64\142.0.7444.175]
+2025-11-28 17:52:29,195 - INFO - Selenium WebDriver initialized
+2025-11-28 17:52:31,343 - INFO - Found 20 data rows
+2025-11-28 17:52:31,344 - INFO - Successfully parsed 20 records
+2025-11-28 17:52:33,457 - INFO - Inserting 20 records into database...
+2025-11-28 17:52:33,462 - ERROR - Error checking duplicate: column "index_name" does not exist
+LINE 3:             WHERE index_name = '1' AND date = '2025-11-28'::...
+                          ^
+HINT:  Perhaps you meant to reference the column "stock_indices.index_value".
+
+2025-11-28 17:52:33,463 - ERROR - Error inserting data: current transaction is aborted, commands ignored until end of transaction block
+
+2025-11-28 17:52:33,465 - ERROR - Error checking duplicate: column "index_name" does not exist
+LINE 3:             WHERE index_name = '2' AND date = '2025-11-28'::...
+                          ^
+HINT:  Perhaps you meant to reference the column "stock_indices.index_value".
+
+2025-11-28 17:52:33,467 - ERROR - Error inserting data: current transaction is aborted, commands ignored until end of transaction block
+
+2025-11-28 17:52:33,469 - ERROR - Error checking duplicate: column "index_name" does not exist
+LINE 3:             WHERE index_name = '3' AND date = '2025-11-28'::...
+                          ^
+HINT:  Perhaps you meant to reference the column "stock_indices.index_value".
+
+2025-11-28 17:52:33,471 - ERROR - Error inserting data: current transaction is aborted, commands ignored until end of transaction block
+
+2025-11-28 17:52:33,472 - ERROR - Error checking duplicate: column "index_name" does not exist
+LINE 3:             WHERE index_name = '4' AND date = '2025-11-28'::...
+                          ^
+HINT:  Perhaps you meant to reference the column "stock_indices.index_value".
+
+2025-11-28 17:52:33,473 - ERROR - Error inserting data: current transaction is aborted, commands ignored until end of transaction block
+
+2025-11-28 17:52:33,474 - ERROR - Error checking duplicate: column "index_name" does not exist
+LINE 3:             WHERE index_name = '5' AND date = '2025-11-28'::...
+                          ^
+HINT:  Perhaps you meant to reference the column "stock_indices.index_value".
+
+2025-11-28 17:52:33,475 - ERROR - Error inserting data: current transaction is aborted, commands ignored until end of transaction block
+
+2025-11-28 17:52:33,475 - ERROR - Error checking duplicate: column "index_name" does not exist
+LINE 3:             WHERE index_name = '6' AND date = '2025-11-28'::...
+                          ^
+HINT:  Perhaps you meant to reference the column "stock_indices.index_value".
+
+2025-11-28 17:52:33,476 - ERROR - Error inserting data: current transaction is aborted, commands ignored until end of transaction block
+
+2025-11-28 17:52:33,476 - ERROR - Error checking duplicate: column "index_name" does not exist
+LINE 3:             WHERE index_name = '7' AND date = '2025-11-28'::...
+                          ^
+HINT:  Perhaps you meant to reference the column "stock_indices.index_value".
+
+2025-11-28 17:52:33,477 - ERROR - Error inserting data: current transaction is aborted, commands ignored until end of transaction block
+
+2025-11-28 17:52:33,477 - ERROR - Error checking duplicate: column "index_name" does not exist
+LINE 3:             WHERE index_name = '8' AND date = '2025-11-28'::...
+                          ^
+HINT:  Perhaps you meant to reference the column "stock_indices.index_value".
+
+2025-11-28 17:52:33,478 - ERROR - Error inserting data: current transaction is aborted, commands ignored until end of transaction block
+
+2025-11-28 17:52:33,478 - ERROR - Error checking duplicate: column "index_name" does not exist
+LINE 3:             WHERE index_name = '9' AND date = '2025-11-28'::...
+                          ^
+HINT:  Perhaps you meant to reference the column "stock_indices.index_value".
+
+2025-11-28 17:52:33,479 - ERROR - Error inserting data: current transaction is aborted, commands ignored until end of transaction block
+
+2025-11-28 17:52:33,480 - ERROR - Error checking duplicate: column "index_name" does not exist
+LINE 3:             WHERE index_name = '10' AND date = '2025-11-28':...
+                          ^
+HINT:  Perhaps you meant to reference the column "stock_indices.index_value".
+
+2025-11-28 17:52:33,480 - ERROR - Error inserting data: current transaction is aborted, commands ignored until end of transaction block
+
+2025-11-28 17:52:33,481 - ERROR - Error checking duplicate: column "index_name" does not exist
+LINE 3:             WHERE index_name = '11' AND date = '2025-11-28':...
+                          ^
+HINT:  Perhaps you meant to reference the column "stock_indices.index_value".
+
+2025-11-28 17:52:33,481 - ERROR - Error inserting data: current transaction is aborted, commands ignored until end of transaction block
+
+2025-11-28 17:52:33,481 - ERROR - Error checking duplicate: column "index_name" does not exist
+LINE 3:             WHERE index_name = '12' AND date = '2025-11-28':...
+                          ^
+HINT:  Perhaps you meant to reference the column "stock_indices.index_value".
+
+2025-11-28 17:52:33,482 - ERROR - Error inserting data: current transaction is aborted, commands ignored until end of transaction block
+
+2025-11-28 17:52:33,483 - ERROR - Error checking duplicate: column "index_name" does not exist
+LINE 3:             WHERE index_name = '13' AND date = '2025-11-28':...
+                          ^
+HINT:  Perhaps you meant to reference the column "stock_indices.index_value".
+
+2025-11-28 17:52:33,484 - ERROR - Error inserting data: current transaction is aborted, commands ignored until end of transaction block
+
+2025-11-28 17:52:33,485 - ERROR - Error checking duplicate: column "index_name" does not exist
+LINE 3:             WHERE index_name = '14' AND date = '2025-11-28':...
+                          ^
+HINT:  Perhaps you meant to reference the column "stock_indices.index_value".
+
+2025-11-28 17:52:33,487 - ERROR - Error inserting data: current transaction is aborted, commands ignored until end of transaction block
+
+2025-11-28 17:52:33,489 - ERROR - Error checking duplicate: column "index_name" does not exist
+LINE 3:             WHERE index_name = '15' AND date = '2025-11-28':...
+                          ^
+HINT:  Perhaps you meant to reference the column "stock_indices.index_value".
+
+2025-11-28 17:52:33,491 - ERROR - Error inserting data: current transaction is aborted, commands ignored until end of transaction block
+
+2025-11-28 17:52:33,492 - ERROR - Error checking duplicate: column "index_name" does not exist
+LINE 3:             WHERE index_name = '16' AND date = '2025-11-28':...
+                          ^
+HINT:  Perhaps you meant to reference the column "stock_indices.index_value".
+
+2025-11-28 17:52:33,493 - ERROR - Error inserting data: current transaction is aborted, commands ignored until end of transaction block
+
+2025-11-28 17:52:33,495 - ERROR - Error checking duplicate: column "index_name" does not exist
+LINE 3:             WHERE index_name = '17' AND date = '2025-11-28':...
+                          ^
+HINT:  Perhaps you meant to reference the column "stock_indices.index_value".
+
+2025-11-28 17:52:33,496 - ERROR - Error inserting data: current transaction is aborted, commands ignored until end of transaction block
+
+2025-11-28 17:52:33,497 - ERROR - Error checking duplicate: column "index_name" does not exist
+LINE 3:             WHERE index_name = '18' AND date = '2025-11-28':...
+                          ^
+HINT:  Perhaps you meant to reference the column "stock_indices.index_value".
+
+2025-11-28 17:52:33,498 - ERROR - Error inserting data: current transaction is aborted, commands ignored until end of transaction block
+
+2025-11-28 17:52:33,499 - ERROR - Error checking duplicate: column "index_name" does not exist
+LINE 3:             WHERE index_name = '19' AND date = '2025-11-28':...
+                          ^
+HINT:  Perhaps you meant to reference the column "stock_indices.index_value".
+
+2025-11-28 17:52:33,500 - ERROR - Error inserting data: current transaction is aborted, commands ignored until end of transaction block
+
+2025-11-28 17:52:33,501 - ERROR - Error checking duplicate: column "index_name" does not exist
+LINE 3:             WHERE index_name = '20' AND date = '2025-11-28':...
+                          ^
+HINT:  Perhaps you meant to reference the column "stock_indices.index_value".
+
+2025-11-28 17:52:33,502 - ERROR - Error inserting data: current transaction is aborted, commands ignored until end of transaction block
+
+2025-11-28 17:52:33,502 - INFO - ==================================================
+2025-11-28 17:52:33,503 - INFO - Scraping Complete!
+2025-11-28 17:52:33,503 - INFO - Total records scraped: 20
+2025-11-28 17:52:33,504 - INFO - Records inserted: 0
+2025-11-28 17:52:33,504 - INFO - Records skipped (duplicates): 0
+2025-11-28 17:52:33,504 - INFO - ==================================================
+2025-11-28 17:52:33,505 - INFO - Database connection closed
+2025-12-01 09:20:51,694 - INFO - ==================================================
+2025-12-01 09:20:51,696 - INFO - Starting ShareSansar Scraper
+2025-12-01 09:20:51,696 - INFO - ==================================================
+2025-12-01 09:20:51,841 - INFO - Successfully connected to PostgreSQL database
+2025-12-01 09:20:51,841 - INFO - Attempting to scrape with requests/BeautifulSoup...
+2025-12-01 09:20:51,842 - INFO - Fetching page (attempt 1/3)
+2025-12-01 09:20:54,141 - INFO - Page fetched successfully
+2025-12-01 09:20:54,167 - INFO - Found 0 data rows
+2025-12-01 09:20:54,169 - INFO - Successfully parsed 0 records
+2025-12-01 09:20:54,170 - INFO - Basic scraper returned no data. Trying Selenium...
+2025-12-01 09:20:54,378 - INFO - ====== WebDriver manager ======
+2025-12-01 09:20:57,076 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-01 09:20:57,710 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-01 09:20:58,342 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-01 09:20:59,750 - INFO - WebDriver version 142.0.7444.175 selected
+2025-12-01 09:20:59,757 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/142.0.7444.175/win32/chromedriver-win32.zip
+2025-12-01 09:20:59,759 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/142.0.7444.175/win32/chromedriver-win32.zip
+2025-12-01 09:21:00,311 - INFO - Driver downloading response is 200
+2025-12-01 09:21:01,970 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-01 09:21:02,704 - INFO - Driver has been saved in cache [C:\Users\newin\.wdm\drivers\chromedriver\win64\142.0.7444.175]
+2025-12-01 09:21:06,392 - INFO - Selenium WebDriver initialized
+2025-12-01 09:21:08,787 - INFO - Found 20 data rows
+2025-12-01 09:21:08,788 - INFO - Successfully parsed 20 records
+2025-12-01 09:21:10,899 - INFO - Inserting 20 records into database...
+2025-12-01 09:21:10,902 - ERROR - Error checking duplicate: column "index_name" does not exist
+LINE 3:             WHERE index_name = '1' AND date = '2025-12-01'::...
+                          ^
+HINT:  Perhaps you meant to reference the column "stock_indices.index_value".
+
+2025-12-01 09:21:10,903 - ERROR - Error inserting data: current transaction is aborted, commands ignored until end of transaction block
+
+2025-12-01 09:21:10,904 - ERROR - Error checking duplicate: column "index_name" does not exist
+LINE 3:             WHERE index_name = '2' AND date = '2025-12-01'::...
+                          ^
+HINT:  Perhaps you meant to reference the column "stock_indices.index_value".
+
+2025-12-01 09:21:10,910 - ERROR - Error inserting data: current transaction is aborted, commands ignored until end of transaction block
+
+2025-12-01 09:21:10,912 - ERROR - Error checking duplicate: column "index_name" does not exist
+LINE 3:             WHERE index_name = '3' AND date = '2025-12-01'::...
+                          ^
+HINT:  Perhaps you meant to reference the column "stock_indices.index_value".
+
+2025-12-01 09:21:10,920 - ERROR - Error inserting data: current transaction is aborted, commands ignored until end of transaction block
+
+2025-12-01 09:21:10,921 - ERROR - Error checking duplicate: column "index_name" does not exist
+LINE 3:             WHERE index_name = '4' AND date = '2025-12-01'::...
+                          ^
+HINT:  Perhaps you meant to reference the column "stock_indices.index_value".
+
+2025-12-01 09:21:10,922 - ERROR - Error inserting data: current transaction is aborted, commands ignored until end of transaction block
+
+2025-12-01 09:21:10,925 - ERROR - Error checking duplicate: column "index_name" does not exist
+LINE 3:             WHERE index_name = '5' AND date = '2025-12-01'::...
+                          ^
+HINT:  Perhaps you meant to reference the column "stock_indices.index_value".
+
+2025-12-01 09:21:10,926 - ERROR - Error inserting data: current transaction is aborted, commands ignored until end of transaction block
+
+2025-12-01 09:21:10,927 - ERROR - Error checking duplicate: column "index_name" does not exist
+LINE 3:             WHERE index_name = '6' AND date = '2025-12-01'::...
+                          ^
+HINT:  Perhaps you meant to reference the column "stock_indices.index_value".
+
+2025-12-01 09:21:10,928 - ERROR - Error inserting data: current transaction is aborted, commands ignored until end of transaction block
+
+2025-12-01 09:21:10,932 - ERROR - Error checking duplicate: column "index_name" does not exist
+LINE 3:             WHERE index_name = '7' AND date = '2025-12-01'::...
+                          ^
+HINT:  Perhaps you meant to reference the column "stock_indices.index_value".
+
+2025-12-01 09:21:10,934 - ERROR - Error inserting data: current transaction is aborted, commands ignored until end of transaction block
+
+2025-12-01 09:21:10,934 - ERROR - Error checking duplicate: column "index_name" does not exist
+LINE 3:             WHERE index_name = '8' AND date = '2025-12-01'::...
+                          ^
+HINT:  Perhaps you meant to reference the column "stock_indices.index_value".
+
+2025-12-01 09:21:10,935 - ERROR - Error inserting data: current transaction is aborted, commands ignored until end of transaction block
+
+2025-12-01 09:21:10,936 - ERROR - Error checking duplicate: column "index_name" does not exist
+LINE 3:             WHERE index_name = '9' AND date = '2025-12-01'::...
+                          ^
+HINT:  Perhaps you meant to reference the column "stock_indices.index_value".
+
+2025-12-01 09:21:10,936 - ERROR - Error inserting data: current transaction is aborted, commands ignored until end of transaction block
+
+2025-12-01 09:21:10,938 - ERROR - Error checking duplicate: column "index_name" does not exist
+LINE 3:             WHERE index_name = '10' AND date = '2025-12-01':...
+                          ^
+HINT:  Perhaps you meant to reference the column "stock_indices.index_value".
+
+2025-12-01 09:21:10,940 - ERROR - Error inserting data: current transaction is aborted, commands ignored until end of transaction block
+
+2025-12-01 09:21:10,941 - ERROR - Error checking duplicate: column "index_name" does not exist
+LINE 3:             WHERE index_name = '11' AND date = '2025-12-01':...
+                          ^
+HINT:  Perhaps you meant to reference the column "stock_indices.index_value".
+
+2025-12-01 09:21:10,942 - ERROR - Error inserting data: current transaction is aborted, commands ignored until end of transaction block
+
+2025-12-01 09:21:10,942 - ERROR - Error checking duplicate: column "index_name" does not exist
+LINE 3:             WHERE index_name = '12' AND date = '2025-12-01':...
+                          ^
+HINT:  Perhaps you meant to reference the column "stock_indices.index_value".
+
+2025-12-01 09:21:10,943 - ERROR - Error inserting data: current transaction is aborted, commands ignored until end of transaction block
+
+2025-12-01 09:21:10,944 - ERROR - Error checking duplicate: column "index_name" does not exist
+LINE 3:             WHERE index_name = '13' AND date = '2025-12-01':...
+                          ^
+HINT:  Perhaps you meant to reference the column "stock_indices.index_value".
+
+2025-12-01 09:21:10,944 - ERROR - Error inserting data: current transaction is aborted, commands ignored until end of transaction block
+
+2025-12-01 09:21:10,945 - ERROR - Error checking duplicate: column "index_name" does not exist
+LINE 3:             WHERE index_name = '14' AND date = '2025-12-01':...
+                          ^
+HINT:  Perhaps you meant to reference the column "stock_indices.index_value".
+
+2025-12-01 09:21:10,946 - ERROR - Error inserting data: current transaction is aborted, commands ignored until end of transaction block
+
+2025-12-01 09:21:10,948 - ERROR - Error checking duplicate: column "index_name" does not exist
+LINE 3:             WHERE index_name = '15' AND date = '2025-12-01':...
+                          ^
+HINT:  Perhaps you meant to reference the column "stock_indices.index_value".
+
+2025-12-01 09:21:10,950 - ERROR - Error inserting data: current transaction is aborted, commands ignored until end of transaction block
+
+2025-12-01 09:21:10,950 - ERROR - Error checking duplicate: column "index_name" does not exist
+LINE 3:             WHERE index_name = '16' AND date = '2025-12-01':...
+                          ^
+HINT:  Perhaps you meant to reference the column "stock_indices.index_value".
+
+2025-12-01 09:21:10,951 - ERROR - Error inserting data: current transaction is aborted, commands ignored until end of transaction block
+
+2025-12-01 09:21:10,953 - ERROR - Error checking duplicate: column "index_name" does not exist
+LINE 3:             WHERE index_name = '17' AND date = '2025-12-01':...
+                          ^
+HINT:  Perhaps you meant to reference the column "stock_indices.index_value".
+
+2025-12-01 09:21:10,958 - ERROR - Error inserting data: current transaction is aborted, commands ignored until end of transaction block
+
+2025-12-01 09:21:10,958 - ERROR - Error checking duplicate: column "index_name" does not exist
+LINE 3:             WHERE index_name = '18' AND date = '2025-12-01':...
+                          ^
+HINT:  Perhaps you meant to reference the column "stock_indices.index_value".
+
+2025-12-01 09:21:10,959 - ERROR - Error inserting data: current transaction is aborted, commands ignored until end of transaction block
+
+2025-12-01 09:21:10,959 - ERROR - Error checking duplicate: column "index_name" does not exist
+LINE 3:             WHERE index_name = '19' AND date = '2025-12-01':...
+                          ^
+HINT:  Perhaps you meant to reference the column "stock_indices.index_value".
+
+2025-12-01 09:21:10,960 - ERROR - Error inserting data: current transaction is aborted, commands ignored until end of transaction block
+
+2025-12-01 09:21:10,960 - ERROR - Error checking duplicate: column "index_name" does not exist
+LINE 3:             WHERE index_name = '20' AND date = '2025-12-01':...
+                          ^
+HINT:  Perhaps you meant to reference the column "stock_indices.index_value".
+
+2025-12-01 09:21:10,961 - ERROR - Error inserting data: current transaction is aborted, commands ignored until end of transaction block
+
+2025-12-01 09:21:10,961 - INFO - ==================================================
+2025-12-01 09:21:10,961 - INFO - Scraping Complete!
+2025-12-01 09:21:10,962 - INFO - Total records scraped: 20
+2025-12-01 09:21:10,963 - INFO - Records inserted: 0
+2025-12-01 09:21:10,963 - INFO - Records skipped (duplicates): 0
+2025-12-01 09:21:10,964 - INFO - ==================================================
+2025-12-01 09:21:10,964 - INFO - Database connection closed
+2025-12-01 09:40:44,573 - INFO - ==================================================
+2025-12-01 09:40:44,573 - INFO - Starting ShareSansar Scraper
+2025-12-01 09:40:44,573 - INFO - ==================================================
+2025-12-01 09:40:44,727 - INFO - Successfully connected to PostgreSQL database
+2025-12-01 09:40:44,728 - INFO - Attempting to scrape with requests/BeautifulSoup...
+2025-12-01 09:40:44,728 - INFO - Fetching page (attempt 1/3)
+2025-12-01 09:40:47,120 - INFO - Page fetched successfully
+2025-12-01 09:40:47,147 - INFO - Found 0 data rows
+2025-12-01 09:40:47,151 - INFO - Successfully parsed 0 records
+2025-12-01 09:40:47,152 - INFO - Basic scraper returned no data. Trying Selenium...
+2025-12-01 09:40:47,289 - INFO - ====== WebDriver manager ======
+2025-12-01 09:40:48,928 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-01 09:40:49,525 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-01 09:40:50,105 - INFO - Driver [C:\Users\newin\.wdm\drivers\chromedriver\win64\142.0.7444.175\chromedriver-win32/chromedriver.exe] found in cache
+2025-12-01 09:40:51,481 - INFO - Selenium WebDriver initialized
+2025-12-01 09:40:53,754 - INFO - Found 20 data rows
+2025-12-01 09:40:53,755 - INFO - Successfully parsed 20 records
+2025-12-01 09:40:55,880 - INFO - Inserting 20 records into database...
+2025-12-01 09:40:55,889 - INFO - Inserted data: Value=2649.52, Date=2025-12-01
+2025-12-01 09:40:55,891 - INFO - Inserted data: Value=2676.03, Date=2025-12-01
+2025-12-01 09:40:55,893 - INFO - Inserted data: Value=2665.6, Date=2025-12-01
+2025-12-01 09:40:55,895 - INFO - Inserted data: Value=2655.99, Date=2025-12-01
+2025-12-01 09:40:55,897 - INFO - Inserted data: Value=2650.66, Date=2025-12-01
+2025-12-01 09:40:55,899 - INFO - Inserted data: Value=2600.22, Date=2025-12-01
+2025-12-01 09:40:55,901 - INFO - Inserted data: Value=2560.29, Date=2025-12-01
+2025-12-01 09:40:55,902 - INFO - Inserted data: Value=2561.08, Date=2025-12-01
+2025-12-01 09:40:55,904 - INFO - Inserted data: Value=2566.07, Date=2025-12-01
+2025-12-01 09:40:55,906 - INFO - Inserted data: Value=2550.36, Date=2025-12-01
+2025-12-01 09:40:55,908 - INFO - Inserted data: Value=2540.57, Date=2025-12-01
+2025-12-01 09:40:55,910 - INFO - Inserted data: Value=2545.73, Date=2025-12-01
+2025-12-01 09:40:55,912 - INFO - Inserted data: Value=2544.59, Date=2025-12-01
+2025-12-01 09:40:55,914 - INFO - Inserted data: Value=2565.16, Date=2025-12-01
+2025-12-01 09:40:55,916 - INFO - Inserted data: Value=2561.94, Date=2025-12-01
+2025-12-01 09:40:55,917 - INFO - Inserted data: Value=2566.09, Date=2025-12-01
+2025-12-01 09:40:55,919 - INFO - Inserted data: Value=2596.12, Date=2025-12-01
+2025-12-01 09:40:55,921 - INFO - Inserted data: Value=2607.42, Date=2025-12-01
+2025-12-01 09:40:55,924 - INFO - Inserted data: Value=2595.24, Date=2025-12-01
+2025-12-01 09:40:55,926 - INFO - Inserted data: Value=2622.89, Date=2025-12-01
+2025-12-01 09:40:55,926 - INFO - ==================================================
+2025-12-01 09:40:55,926 - INFO - Scraping Complete!
+2025-12-01 09:40:55,927 - INFO - Total records scraped: 20
+2025-12-01 09:40:55,927 - INFO - Records inserted: 20
+2025-12-01 09:40:55,928 - INFO - Records skipped (duplicates): 0
+2025-12-01 09:40:55,928 - INFO - ==================================================
+2025-12-01 09:40:55,929 - INFO - Database connection closed
+2025-12-01 09:58:08,047 - INFO - ==================================================
+2025-12-01 09:58:08,048 - INFO - Starting ShareSansar Scraper
+2025-12-01 09:58:08,048 - INFO - ==================================================
+2025-12-01 09:58:08,190 - INFO - Successfully connected to PostgreSQL database
+2025-12-01 09:58:08,191 - INFO - Attempting to scrape with requests/BeautifulSoup...
+2025-12-01 09:58:08,191 - INFO - Fetching page (attempt 1/3)
+2025-12-01 09:58:10,269 - INFO - Page fetched successfully
+2025-12-01 09:58:10,295 - INFO - Found 0 data rows
+2025-12-01 09:58:10,296 - INFO - Successfully parsed 0 records
+2025-12-01 09:58:10,296 - INFO - Basic scraper returned no data. Trying Selenium...
+2025-12-01 09:58:10,407 - INFO - ====== WebDriver manager ======
+2025-12-01 09:58:11,902 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-01 09:58:12,452 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-01 09:58:13,030 - INFO - Driver [C:\Users\newin\.wdm\drivers\chromedriver\win64\142.0.7444.175\chromedriver-win32/chromedriver.exe] found in cache
+2025-12-01 09:58:14,342 - INFO - Selenium WebDriver initialized
+2025-12-01 09:58:17,117 - INFO - Found 20 data rows
+2025-12-01 09:58:17,118 - INFO - Successfully parsed 20 records
+2025-12-01 09:58:19,242 - INFO - Inserting 20 records into database...
+2025-12-01 09:58:19,249 - INFO - Inserted data: Value=2649.52, Date=2025-12-01
+2025-12-01 09:58:19,258 - INFO - Inserted data: Value=2676.03, Date=2025-12-01
+2025-12-01 09:58:19,260 - INFO - Inserted data: Value=2665.6, Date=2025-12-01
+2025-12-01 09:58:19,263 - INFO - Inserted data: Value=2655.99, Date=2025-12-01
+2025-12-01 09:58:19,265 - INFO - Inserted data: Value=2650.66, Date=2025-12-01
+2025-12-01 09:58:19,267 - INFO - Inserted data: Value=2600.22, Date=2025-12-01
+2025-12-01 09:58:19,269 - INFO - Inserted data: Value=2560.29, Date=2025-12-01
+2025-12-01 09:58:19,271 - INFO - Inserted data: Value=2561.08, Date=2025-12-01
+2025-12-01 09:58:19,274 - INFO - Inserted data: Value=2566.07, Date=2025-12-01
+2025-12-01 09:58:19,276 - INFO - Inserted data: Value=2550.36, Date=2025-12-01
+2025-12-01 09:58:19,283 - INFO - Inserted data: Value=2540.57, Date=2025-12-01
+2025-12-01 09:58:19,285 - INFO - Inserted data: Value=2545.73, Date=2025-12-01
+2025-12-01 09:58:19,290 - INFO - Inserted data: Value=2544.59, Date=2025-12-01
+2025-12-01 09:58:19,293 - INFO - Inserted data: Value=2565.16, Date=2025-12-01
+2025-12-01 09:58:19,295 - INFO - Inserted data: Value=2561.94, Date=2025-12-01
+2025-12-01 09:58:19,297 - INFO - Inserted data: Value=2566.09, Date=2025-12-01
+2025-12-01 09:58:19,299 - INFO - Inserted data: Value=2596.12, Date=2025-12-01
+2025-12-01 09:58:19,302 - INFO - Inserted data: Value=2607.42, Date=2025-12-01
+2025-12-01 09:58:19,306 - INFO - Inserted data: Value=2595.24, Date=2025-12-01
+2025-12-01 09:58:19,309 - INFO - Inserted data: Value=2622.89, Date=2025-12-01
+2025-12-01 09:58:19,309 - INFO - ==================================================
+2025-12-01 09:58:19,309 - INFO - Scraping Complete!
+2025-12-01 09:58:19,309 - INFO - Total records scraped: 20
+2025-12-01 09:58:19,310 - INFO - Records inserted: 20
+2025-12-01 09:58:19,310 - INFO - Records skipped (duplicates): 0
+2025-12-01 09:58:19,310 - INFO - ==================================================
+2025-12-01 09:58:19,311 - INFO - Database connection closed
+2025-12-01 10:12:13,945 - INFO - ==================================================
+2025-12-01 10:12:13,946 - INFO - Starting ShareSansar Scraper
+2025-12-01 10:12:13,946 - INFO - ==================================================
+2025-12-01 10:12:14,103 - INFO - Successfully connected to PostgreSQL database
+2025-12-01 10:12:14,104 - INFO - ====== WebDriver manager ======
+2025-12-01 10:12:15,686 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-01 10:12:16,210 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-01 10:12:16,735 - INFO - Driver [C:\Users\newin\.wdm\drivers\chromedriver\win64\142.0.7444.175\chromedriver-win32/chromedriver.exe] found in cache
+2025-12-01 10:12:18,043 - INFO - Chrome WebDriver initialized
+2025-12-01 10:12:18,044 - INFO - Fetching: https://www.sharesansar.com/indices-sub-indices
+2025-12-01 10:12:23,417 - INFO - Page loaded successfully
+2025-12-01 10:12:23,470 - INFO - Found 20 data rows
+2025-12-01 10:12:23,471 - INFO - Parsed: Value=2649.52, Change=-26.51, %=-0.99, Turnover=7085449433.59, Date=2025-11-30
+2025-12-01 10:12:23,472 - INFO - Parsed: Value=2676.03, Change=10.43, %=0.39, Turnover=6662383143.46, Date=2025-11-27
+2025-12-01 10:12:23,472 - INFO - Parsed: Value=2665.6, Change=9.61, %=0.36, Turnover=6692971095.04, Date=2025-11-26
+2025-12-01 10:12:23,472 - INFO - Parsed: Value=2655.99, Change=5.32, %=0.2, Turnover=5823028663.96, Date=2025-11-25
+2025-12-01 10:12:23,473 - INFO - Parsed: Value=2650.66, Change=50.44, %=1.94, Turnover=7035480136.98, Date=2025-11-24
+2025-12-01 10:12:23,473 - INFO - Parsed: Value=2600.22, Change=39.92, %=1.55, Turnover=6286733916.87, Date=2025-11-23
+2025-12-01 10:12:23,473 - INFO - Parsed: Value=2560.29, Change=-0.79, %=-0.03, Turnover=4688868299.23, Date=2025-11-20
+2025-12-01 10:12:23,474 - INFO - Parsed: Value=2561.08, Change=-4.98, %=-0.19, Turnover=3778632771.3, Date=2025-11-19
+2025-12-01 10:12:23,474 - INFO - Parsed: Value=2566.07, Change=15.7, %=0.61, Turnover=4105406134.01, Date=2025-11-18
+2025-12-01 10:12:23,474 - INFO - Parsed: Value=2550.36, Change=9.78, %=0.38, Turnover=3946074358.89, Date=2025-11-17
+2025-12-01 10:12:23,475 - INFO - Parsed: Value=2540.57, Change=-5.15, %=-0.2, Turnover=3893975793.73, Date=2025-11-16
+2025-12-01 10:12:23,475 - INFO - Parsed: Value=2545.73, Change=1.13, %=0.04, Turnover=3499817772.82, Date=2025-11-13
+2025-12-01 10:12:23,475 - INFO - Parsed: Value=2544.59, Change=-20.56, %=-0.8, Turnover=3848586411.67, Date=2025-11-12
+2025-12-01 10:12:23,476 - INFO - Parsed: Value=2565.16, Change=3.21, %=0.12, Turnover=3626175110.66, Date=2025-11-11
+2025-12-01 10:12:23,476 - INFO - Parsed: Value=2561.94, Change=-4.15, %=-0.16, Turnover=4514408236.33, Date=2025-11-10
+2025-12-01 10:12:23,476 - INFO - Parsed: Value=2566.09, Change=-30.02, %=-1.15, Turnover=4907624328.39, Date=2025-11-09
+2025-12-01 10:12:23,477 - INFO - Parsed: Value=2596.12, Change=-11.29, %=-0.43, Turnover=5416939357.22, Date=2025-11-06
+2025-12-01 10:12:23,477 - INFO - Parsed: Value=2607.42, Change=12.17, %=0.46, Turnover=4681922814.96, Date=2025-11-05
+2025-12-01 10:12:23,478 - INFO - Parsed: Value=2595.24, Change=-27.64, %=-1.05, Turnover=5150768938.97, Date=2025-11-04
+2025-12-01 10:12:23,478 - INFO - Parsed: Value=2622.89, Change=-8.24, %=-0.31, Turnover=6052226903.77, Date=2025-11-03
+2025-12-01 10:12:23,478 - INFO - Successfully parsed 20 records
+2025-12-01 10:12:25,619 - INFO - Browser closed
+2025-12-01 10:12:25,621 - INFO - Inserting 20 records...
+2025-12-01 10:12:25,627 - INFO - Inserted: Value=2649.52, Turnover=7085449433.59, Date=2025-11-30
+2025-12-01 10:12:25,653 - INFO - Inserted: Value=2676.03, Turnover=6662383143.46, Date=2025-11-27
+2025-12-01 10:12:25,655 - INFO - Inserted: Value=2665.6, Turnover=6692971095.04, Date=2025-11-26
+2025-12-01 10:12:25,659 - INFO - Inserted: Value=2655.99, Turnover=5823028663.96, Date=2025-11-25
+2025-12-01 10:12:25,667 - INFO - Inserted: Value=2650.66, Turnover=7035480136.98, Date=2025-11-24
+2025-12-01 10:12:25,674 - INFO - Inserted: Value=2600.22, Turnover=6286733916.87, Date=2025-11-23
+2025-12-01 10:12:25,680 - INFO - Inserted: Value=2560.29, Turnover=4688868299.23, Date=2025-11-20
+2025-12-01 10:12:25,685 - INFO - Inserted: Value=2561.08, Turnover=3778632771.3, Date=2025-11-19
+2025-12-01 10:12:25,687 - INFO - Inserted: Value=2566.07, Turnover=4105406134.01, Date=2025-11-18
+2025-12-01 10:12:25,689 - INFO - Inserted: Value=2550.36, Turnover=3946074358.89, Date=2025-11-17
+2025-12-01 10:12:25,691 - INFO - Inserted: Value=2540.57, Turnover=3893975793.73, Date=2025-11-16
+2025-12-01 10:12:25,693 - INFO - Inserted: Value=2545.73, Turnover=3499817772.82, Date=2025-11-13
+2025-12-01 10:12:25,699 - INFO - Inserted: Value=2544.59, Turnover=3848586411.67, Date=2025-11-12
+2025-12-01 10:12:25,702 - INFO - Inserted: Value=2565.16, Turnover=3626175110.66, Date=2025-11-11
+2025-12-01 10:12:25,704 - INFO - Inserted: Value=2561.94, Turnover=4514408236.33, Date=2025-11-10
+2025-12-01 10:12:25,705 - INFO - Inserted: Value=2566.09, Turnover=4907624328.39, Date=2025-11-09
+2025-12-01 10:12:25,721 - INFO - Inserted: Value=2596.12, Turnover=5416939357.22, Date=2025-11-06
+2025-12-01 10:12:25,725 - INFO - Inserted: Value=2607.42, Turnover=4681922814.96, Date=2025-11-05
+2025-12-01 10:12:25,730 - INFO - Inserted: Value=2595.24, Turnover=5150768938.97, Date=2025-11-04
+2025-12-01 10:12:25,738 - INFO - Inserted: Value=2622.89, Turnover=6052226903.77, Date=2025-11-03
+2025-12-01 10:12:25,739 - INFO - ==================================================
+2025-12-01 10:12:25,739 - INFO - Scraping Complete!
+2025-12-01 10:12:25,740 - INFO - Total scraped: 20
+2025-12-01 10:12:25,740 - INFO - Inserted: 20
+2025-12-01 10:12:25,740 - INFO - Skipped (duplicates): 0
+2025-12-01 10:12:25,740 - INFO - ==================================================
+2025-12-01 10:12:25,740 - INFO - Database connection closed
+2025-12-01 10:14:02,019 - INFO - ==================================================
+2025-12-01 10:14:02,019 - INFO - Starting ShareSansar Scraper
+2025-12-01 10:14:02,019 - INFO - ==================================================
+2025-12-01 10:14:02,161 - INFO - Successfully connected to PostgreSQL database
+2025-12-01 10:14:02,161 - INFO - ====== WebDriver manager ======
+2025-12-01 10:14:03,348 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-01 10:14:03,882 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-01 10:14:04,431 - INFO - Driver [C:\Users\newin\.wdm\drivers\chromedriver\win64\142.0.7444.175\chromedriver-win32/chromedriver.exe] found in cache
+2025-12-01 10:14:05,717 - INFO - Chrome WebDriver initialized
+2025-12-01 10:14:05,717 - INFO - Fetching: https://www.sharesansar.com/indices-sub-indices
+2025-12-01 10:14:11,178 - INFO - Page loaded successfully
+2025-12-01 10:14:11,234 - INFO - Found 20 data rows
+2025-12-01 10:14:11,235 - INFO - Parsed: Value=2649.52, Change=-26.51, %=-0.99, Turnover=7085449433.59, Date=2025-11-30
+2025-12-01 10:14:11,235 - INFO - Parsed: Value=2676.03, Change=10.43, %=0.39, Turnover=6662383143.46, Date=2025-11-27
+2025-12-01 10:14:11,235 - INFO - Parsed: Value=2665.6, Change=9.61, %=0.36, Turnover=6692971095.04, Date=2025-11-26
+2025-12-01 10:14:11,235 - INFO - Parsed: Value=2655.99, Change=5.32, %=0.2, Turnover=5823028663.96, Date=2025-11-25
+2025-12-01 10:14:11,236 - INFO - Parsed: Value=2650.66, Change=50.44, %=1.94, Turnover=7035480136.98, Date=2025-11-24
+2025-12-01 10:14:11,236 - INFO - Parsed: Value=2600.22, Change=39.92, %=1.55, Turnover=6286733916.87, Date=2025-11-23
+2025-12-01 10:14:11,236 - INFO - Parsed: Value=2560.29, Change=-0.79, %=-0.03, Turnover=4688868299.23, Date=2025-11-20
+2025-12-01 10:14:11,237 - INFO - Parsed: Value=2561.08, Change=-4.98, %=-0.19, Turnover=3778632771.3, Date=2025-11-19
+2025-12-01 10:14:11,237 - INFO - Parsed: Value=2566.07, Change=15.7, %=0.61, Turnover=4105406134.01, Date=2025-11-18
+2025-12-01 10:14:11,237 - INFO - Parsed: Value=2550.36, Change=9.78, %=0.38, Turnover=3946074358.89, Date=2025-11-17
+2025-12-01 10:14:11,237 - INFO - Parsed: Value=2540.57, Change=-5.15, %=-0.2, Turnover=3893975793.73, Date=2025-11-16
+2025-12-01 10:14:11,238 - INFO - Parsed: Value=2545.73, Change=1.13, %=0.04, Turnover=3499817772.82, Date=2025-11-13
+2025-12-01 10:14:11,240 - INFO - Parsed: Value=2544.59, Change=-20.56, %=-0.8, Turnover=3848586411.67, Date=2025-11-12
+2025-12-01 10:14:11,243 - INFO - Parsed: Value=2565.16, Change=3.21, %=0.12, Turnover=3626175110.66, Date=2025-11-11
+2025-12-01 10:14:11,243 - INFO - Parsed: Value=2561.94, Change=-4.15, %=-0.16, Turnover=4514408236.33, Date=2025-11-10
+2025-12-01 10:14:11,243 - INFO - Parsed: Value=2566.09, Change=-30.02, %=-1.15, Turnover=4907624328.39, Date=2025-11-09
+2025-12-01 10:14:11,244 - INFO - Parsed: Value=2596.12, Change=-11.29, %=-0.43, Turnover=5416939357.22, Date=2025-11-06
+2025-12-01 10:14:11,244 - INFO - Parsed: Value=2607.42, Change=12.17, %=0.46, Turnover=4681922814.96, Date=2025-11-05
+2025-12-01 10:14:11,244 - INFO - Parsed: Value=2595.24, Change=-27.64, %=-1.05, Turnover=5150768938.97, Date=2025-11-04
+2025-12-01 10:14:11,245 - INFO - Parsed: Value=2622.89, Change=-8.24, %=-0.31, Turnover=6052226903.77, Date=2025-11-03
+2025-12-01 10:14:11,245 - INFO - Successfully parsed 20 records
+2025-12-01 10:14:13,404 - INFO - Browser closed
+2025-12-01 10:14:13,405 - INFO - Inserting 20 records...
+2025-12-01 10:14:13,412 - INFO - Inserted: Value=2649.52, Turnover=7085449433.59, Date=2025-11-30
+2025-12-01 10:14:13,433 - INFO - Inserted: Value=2676.03, Turnover=6662383143.46, Date=2025-11-27
+2025-12-01 10:14:13,435 - INFO - Inserted: Value=2665.6, Turnover=6692971095.04, Date=2025-11-26
+2025-12-01 10:14:13,437 - INFO - Inserted: Value=2655.99, Turnover=5823028663.96, Date=2025-11-25
+2025-12-01 10:14:13,441 - INFO - Inserted: Value=2650.66, Turnover=7035480136.98, Date=2025-11-24
+2025-12-01 10:14:13,445 - INFO - Inserted: Value=2600.22, Turnover=6286733916.87, Date=2025-11-23
+2025-12-01 10:14:13,447 - INFO - Inserted: Value=2560.29, Turnover=4688868299.23, Date=2025-11-20
+2025-12-01 10:14:13,449 - INFO - Inserted: Value=2561.08, Turnover=3778632771.3, Date=2025-11-19
+2025-12-01 10:14:13,451 - INFO - Inserted: Value=2566.07, Turnover=4105406134.01, Date=2025-11-18
+2025-12-01 10:14:13,453 - INFO - Inserted: Value=2550.36, Turnover=3946074358.89, Date=2025-11-17
+2025-12-01 10:14:13,454 - INFO - Inserted: Value=2540.57, Turnover=3893975793.73, Date=2025-11-16
+2025-12-01 10:14:13,459 - INFO - Inserted: Value=2545.73, Turnover=3499817772.82, Date=2025-11-13
+2025-12-01 10:14:13,468 - INFO - Inserted: Value=2544.59, Turnover=3848586411.67, Date=2025-11-12
+2025-12-01 10:14:13,470 - INFO - Inserted: Value=2565.16, Turnover=3626175110.66, Date=2025-11-11
+2025-12-01 10:14:13,471 - INFO - Inserted: Value=2561.94, Turnover=4514408236.33, Date=2025-11-10
+2025-12-01 10:14:13,476 - INFO - Inserted: Value=2566.09, Turnover=4907624328.39, Date=2025-11-09
+2025-12-01 10:14:13,480 - INFO - Inserted: Value=2596.12, Turnover=5416939357.22, Date=2025-11-06
+2025-12-01 10:14:13,481 - INFO - Inserted: Value=2607.42, Turnover=4681922814.96, Date=2025-11-05
+2025-12-01 10:14:13,482 - INFO - Inserted: Value=2595.24, Turnover=5150768938.97, Date=2025-11-04
+2025-12-01 10:14:13,484 - INFO - Inserted: Value=2622.89, Turnover=6052226903.77, Date=2025-11-03
+2025-12-01 10:14:13,485 - INFO - ==================================================
+2025-12-01 10:14:13,485 - INFO - Scraping Complete!
+2025-12-01 10:14:13,485 - INFO - Total scraped: 20
+2025-12-01 10:14:13,485 - INFO - Inserted: 20
+2025-12-01 10:14:13,485 - INFO - Skipped (duplicates): 0
+2025-12-01 10:14:13,486 - INFO - ==================================================
+2025-12-01 10:14:13,486 - INFO - Database connection closed
+2025-12-01 11:27:19,133 - INFO - ==================================================
+2025-12-01 11:27:19,133 - INFO - Starting ShareSansar Scraper
+2025-12-01 11:27:19,134 - INFO - ==================================================
+2025-12-01 11:27:19,280 - INFO - Successfully connected to PostgreSQL database
+2025-12-01 11:27:19,280 - INFO - ====== WebDriver manager ======
+2025-12-01 11:27:20,989 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-01 11:27:21,540 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-01 11:27:22,112 - INFO - Driver [C:\Users\newin\.wdm\drivers\chromedriver\win64\142.0.7444.175\chromedriver-win32/chromedriver.exe] found in cache
+2025-12-01 11:27:23,437 - INFO - Chrome WebDriver initialized
+2025-12-01 11:27:23,438 - INFO - Fetching: https://www.sharesansar.com/indices-sub-indices
+2025-12-01 11:27:26,039 - INFO - Current entries shown: 20
+2025-12-01 11:27:26,116 - INFO - Changed to show 50 entries (maximum)
+2025-12-01 11:27:29,136 - INFO - Rows available after changing dropdown: 22
+2025-12-01 11:27:29,137 - INFO - Page loaded successfully
+2025-12-01 11:27:29,191 - INFO - Found 22 data rows
+2025-12-01 11:27:29,192 - INFO - Parsed: Value=2649.52, Change=-26.51, %=-0.99, Turnover=7085449433.59, Date=2025-11-30
+2025-12-01 11:27:29,192 - INFO - Parsed: Value=2676.03, Change=10.43, %=0.39, Turnover=6662383143.46, Date=2025-11-27
+2025-12-01 11:27:29,193 - INFO - Parsed: Value=2665.6, Change=9.61, %=0.36, Turnover=6692971095.04, Date=2025-11-26
+2025-12-01 11:27:29,193 - INFO - Parsed: Value=2655.99, Change=5.32, %=0.2, Turnover=5823028663.96, Date=2025-11-25
+2025-12-01 11:27:29,194 - INFO - Parsed: Value=2650.66, Change=50.44, %=1.94, Turnover=7035480136.98, Date=2025-11-24
+2025-12-01 11:27:29,194 - INFO - Parsed: Value=2600.22, Change=39.92, %=1.55, Turnover=6286733916.87, Date=2025-11-23
+2025-12-01 11:27:29,194 - INFO - Parsed: Value=2560.29, Change=-0.79, %=-0.03, Turnover=4688868299.23, Date=2025-11-20
+2025-12-01 11:27:29,195 - INFO - Parsed: Value=2561.08, Change=-4.98, %=-0.19, Turnover=3778632771.3, Date=2025-11-19
+2025-12-01 11:27:29,195 - INFO - Parsed: Value=2566.07, Change=15.7, %=0.61, Turnover=4105406134.01, Date=2025-11-18
+2025-12-01 11:27:29,195 - INFO - Parsed: Value=2550.36, Change=9.78, %=0.38, Turnover=3946074358.89, Date=2025-11-17
+2025-12-01 11:27:29,196 - INFO - Parsed: Value=2540.57, Change=-5.15, %=-0.2, Turnover=3893975793.73, Date=2025-11-16
+2025-12-01 11:27:29,196 - INFO - Parsed: Value=2545.73, Change=1.13, %=0.04, Turnover=3499817772.82, Date=2025-11-13
+2025-12-01 11:27:29,196 - INFO - Parsed: Value=2544.59, Change=-20.56, %=-0.8, Turnover=3848586411.67, Date=2025-11-12
+2025-12-01 11:27:29,197 - INFO - Parsed: Value=2565.16, Change=3.21, %=0.12, Turnover=3626175110.66, Date=2025-11-11
+2025-12-01 11:27:29,197 - INFO - Parsed: Value=2561.94, Change=-4.15, %=-0.16, Turnover=4514408236.33, Date=2025-11-10
+2025-12-01 11:27:29,197 - INFO - Parsed: Value=2566.09, Change=-30.02, %=-1.15, Turnover=4907624328.39, Date=2025-11-09
+2025-12-01 11:27:29,198 - INFO - Parsed: Value=2596.12, Change=-11.29, %=-0.43, Turnover=5416939357.22, Date=2025-11-06
+2025-12-01 11:27:29,198 - INFO - Parsed: Value=2607.42, Change=12.17, %=0.46, Turnover=4681922814.96, Date=2025-11-05
+2025-12-01 11:27:29,199 - INFO - Parsed: Value=2595.24, Change=-27.64, %=-1.05, Turnover=5150768938.97, Date=2025-11-04
+2025-12-01 11:27:29,199 - INFO - Parsed: Value=2622.89, Change=-8.24, %=-0.31, Turnover=6052226903.77, Date=2025-11-03
+2025-12-01 11:27:29,284 - INFO - Parsed: Value=2631.14, Change=30.75, %=1.18, Turnover=9203146429.51, Date=2025-11-02
+2025-12-01 11:27:29,285 - INFO - Parsed: Value=2600.38, Change=34.22, %=1.33, Turnover=7513938473.44, Date=2025-10-30
+2025-12-01 11:27:29,285 - INFO - Successfully parsed 22 records
+2025-12-01 11:27:31,431 - INFO - Browser closed
+2025-12-01 11:27:31,433 - INFO - Inserting 22 records...
+2025-12-01 11:27:31,436 - INFO - Skipping duplicate: Value=2649.52 on 2025-11-30
+2025-12-01 11:27:31,441 - INFO - Skipping duplicate: Value=2676.03 on 2025-11-27
+2025-12-01 11:27:31,442 - INFO - Skipping duplicate: Value=2665.6 on 2025-11-26
+2025-12-01 11:27:31,443 - INFO - Skipping duplicate: Value=2655.99 on 2025-11-25
+2025-12-01 11:27:31,444 - INFO - Skipping duplicate: Value=2650.66 on 2025-11-24
+2025-12-01 11:27:31,444 - INFO - Skipping duplicate: Value=2600.22 on 2025-11-23
+2025-12-01 11:27:31,446 - INFO - Skipping duplicate: Value=2560.29 on 2025-11-20
+2025-12-01 11:27:31,447 - INFO - Skipping duplicate: Value=2561.08 on 2025-11-19
+2025-12-01 11:27:31,449 - INFO - Skipping duplicate: Value=2566.07 on 2025-11-18
+2025-12-01 11:27:31,449 - INFO - Skipping duplicate: Value=2550.36 on 2025-11-17
+2025-12-01 11:27:31,450 - INFO - Skipping duplicate: Value=2540.57 on 2025-11-16
+2025-12-01 11:27:31,451 - INFO - Skipping duplicate: Value=2545.73 on 2025-11-13
+2025-12-01 11:27:31,452 - INFO - Skipping duplicate: Value=2544.59 on 2025-11-12
+2025-12-01 11:27:31,453 - INFO - Skipping duplicate: Value=2565.16 on 2025-11-11
+2025-12-01 11:27:31,455 - INFO - Skipping duplicate: Value=2561.94 on 2025-11-10
+2025-12-01 11:27:31,463 - INFO - Skipping duplicate: Value=2566.09 on 2025-11-09
+2025-12-01 11:27:31,465 - INFO - Skipping duplicate: Value=2596.12 on 2025-11-06
+2025-12-01 11:27:31,468 - INFO - Skipping duplicate: Value=2607.42 on 2025-11-05
+2025-12-01 11:27:31,468 - INFO - Skipping duplicate: Value=2595.24 on 2025-11-04
+2025-12-01 11:27:31,469 - INFO - Skipping duplicate: Value=2622.89 on 2025-11-03
+2025-12-01 11:27:31,475 - INFO - Inserted: Value=2631.14, Turnover=9203146429.51, Date=2025-11-02
+2025-12-01 11:27:31,485 - INFO - Inserted: Value=2600.38, Turnover=7513938473.44, Date=2025-10-30
+2025-12-01 11:27:31,486 - INFO - ==================================================
+2025-12-01 11:27:31,486 - INFO - Scraping Complete!
+2025-12-01 11:27:31,487 - INFO - Total scraped: 22
+2025-12-01 11:27:31,487 - INFO - Inserted: 2
+2025-12-01 11:27:31,488 - INFO - Skipped (duplicates): 20
+2025-12-01 11:27:31,488 - INFO - ==================================================
+2025-12-01 11:27:31,488 - INFO - Database connection closed
+2025-12-01 11:29:19,627 - INFO - ==================================================
+2025-12-01 11:29:19,627 - INFO - Starting ShareSansar Scraper
+2025-12-01 11:29:19,627 - INFO - ==================================================
+2025-12-01 11:29:19,771 - INFO - Successfully connected to PostgreSQL database
+2025-12-01 11:29:19,772 - INFO - ====== WebDriver manager ======
+2025-12-01 11:29:20,954 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-01 11:29:21,493 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-01 11:29:22,052 - INFO - Driver [C:\Users\newin\.wdm\drivers\chromedriver\win64\142.0.7444.175\chromedriver-win32/chromedriver.exe] found in cache
+2025-12-01 11:29:23,305 - INFO - Chrome WebDriver initialized
+2025-12-01 11:29:23,305 - INFO - Fetching: https://www.sharesansar.com/indices-sub-indices
+2025-12-01 11:29:25,831 - INFO - Current entries shown: 20
+2025-12-01 11:29:25,914 - INFO - Changed to show 50 entries (maximum)
+2025-12-01 11:29:28,942 - INFO - Rows available after changing dropdown: 22
+2025-12-01 11:29:28,943 - INFO - Page loaded successfully
+2025-12-01 11:29:28,997 - INFO - Found 22 data rows
+2025-12-01 11:29:28,999 - INFO - Parsed: Value=2649.52, Change=-26.51, %=-0.99, Turnover=7085449433.59, Date=2025-11-30
+2025-12-01 11:29:29,002 - INFO - Parsed: Value=2676.03, Change=10.43, %=0.39, Turnover=6662383143.46, Date=2025-11-27
+2025-12-01 11:29:29,002 - INFO - Parsed: Value=2665.6, Change=9.61, %=0.36, Turnover=6692971095.04, Date=2025-11-26
+2025-12-01 11:29:29,003 - INFO - Parsed: Value=2655.99, Change=5.32, %=0.2, Turnover=5823028663.96, Date=2025-11-25
+2025-12-01 11:29:29,003 - INFO - Parsed: Value=2650.66, Change=50.44, %=1.94, Turnover=7035480136.98, Date=2025-11-24
+2025-12-01 11:29:29,003 - INFO - Parsed: Value=2600.22, Change=39.92, %=1.55, Turnover=6286733916.87, Date=2025-11-23
+2025-12-01 11:29:29,004 - INFO - Parsed: Value=2560.29, Change=-0.79, %=-0.03, Turnover=4688868299.23, Date=2025-11-20
+2025-12-01 11:29:29,004 - INFO - Parsed: Value=2561.08, Change=-4.98, %=-0.19, Turnover=3778632771.3, Date=2025-11-19
+2025-12-01 11:29:29,004 - INFO - Parsed: Value=2566.07, Change=15.7, %=0.61, Turnover=4105406134.01, Date=2025-11-18
+2025-12-01 11:29:29,005 - INFO - Parsed: Value=2550.36, Change=9.78, %=0.38, Turnover=3946074358.89, Date=2025-11-17
+2025-12-01 11:29:29,006 - INFO - Parsed: Value=2540.57, Change=-5.15, %=-0.2, Turnover=3893975793.73, Date=2025-11-16
+2025-12-01 11:29:29,006 - INFO - Parsed: Value=2545.73, Change=1.13, %=0.04, Turnover=3499817772.82, Date=2025-11-13
+2025-12-01 11:29:29,006 - INFO - Parsed: Value=2544.59, Change=-20.56, %=-0.8, Turnover=3848586411.67, Date=2025-11-12
+2025-12-01 11:29:29,007 - INFO - Parsed: Value=2565.16, Change=3.21, %=0.12, Turnover=3626175110.66, Date=2025-11-11
+2025-12-01 11:29:29,007 - INFO - Parsed: Value=2561.94, Change=-4.15, %=-0.16, Turnover=4514408236.33, Date=2025-11-10
+2025-12-01 11:29:29,007 - INFO - Parsed: Value=2566.09, Change=-30.02, %=-1.15, Turnover=4907624328.39, Date=2025-11-09
+2025-12-01 11:29:29,007 - INFO - Parsed: Value=2596.12, Change=-11.29, %=-0.43, Turnover=5416939357.22, Date=2025-11-06
+2025-12-01 11:29:29,008 - INFO - Parsed: Value=2607.42, Change=12.17, %=0.46, Turnover=4681922814.96, Date=2025-11-05
+2025-12-01 11:29:29,008 - INFO - Parsed: Value=2595.24, Change=-27.64, %=-1.05, Turnover=5150768938.97, Date=2025-11-04
+2025-12-01 11:29:29,008 - INFO - Parsed: Value=2622.89, Change=-8.24, %=-0.31, Turnover=6052226903.77, Date=2025-11-03
+2025-12-01 11:29:29,009 - INFO - Parsed: Value=2631.14, Change=30.75, %=1.18, Turnover=9203146429.51, Date=2025-11-02
+2025-12-01 11:29:29,009 - INFO - Parsed: Value=2600.38, Change=34.22, %=1.33, Turnover=7513938473.44, Date=2025-10-30
+2025-12-01 11:29:29,009 - INFO - Successfully parsed 22 records
+2025-12-01 11:29:31,155 - INFO - Browser closed
+2025-12-01 11:29:31,156 - INFO - Inserting 22 records...
+2025-12-01 11:29:31,158 - INFO - Skipping duplicate: Value=2649.52 on 2025-11-30
+2025-12-01 11:29:31,159 - INFO - Skipping duplicate: Value=2676.03 on 2025-11-27
+2025-12-01 11:29:31,160 - INFO - Skipping duplicate: Value=2665.6 on 2025-11-26
+2025-12-01 11:29:31,188 - INFO - Skipping duplicate: Value=2655.99 on 2025-11-25
+2025-12-01 11:29:31,189 - INFO - Skipping duplicate: Value=2650.66 on 2025-11-24
+2025-12-01 11:29:31,190 - INFO - Skipping duplicate: Value=2600.22 on 2025-11-23
+2025-12-01 11:29:31,191 - INFO - Skipping duplicate: Value=2560.29 on 2025-11-20
+2025-12-01 11:29:31,192 - INFO - Skipping duplicate: Value=2561.08 on 2025-11-19
+2025-12-01 11:29:31,194 - INFO - Skipping duplicate: Value=2566.07 on 2025-11-18
+2025-12-01 11:29:31,195 - INFO - Skipping duplicate: Value=2550.36 on 2025-11-17
+2025-12-01 11:29:31,196 - INFO - Skipping duplicate: Value=2540.57 on 2025-11-16
+2025-12-01 11:29:31,197 - INFO - Skipping duplicate: Value=2545.73 on 2025-11-13
+2025-12-01 11:29:31,203 - INFO - Skipping duplicate: Value=2544.59 on 2025-11-12
+2025-12-01 11:29:31,204 - INFO - Skipping duplicate: Value=2565.16 on 2025-11-11
+2025-12-01 11:29:31,205 - INFO - Skipping duplicate: Value=2561.94 on 2025-11-10
+2025-12-01 11:29:31,206 - INFO - Skipping duplicate: Value=2566.09 on 2025-11-09
+2025-12-01 11:29:31,207 - INFO - Skipping duplicate: Value=2596.12 on 2025-11-06
+2025-12-01 11:29:31,208 - INFO - Skipping duplicate: Value=2607.42 on 2025-11-05
+2025-12-01 11:29:31,208 - INFO - Skipping duplicate: Value=2595.24 on 2025-11-04
+2025-12-01 11:29:31,209 - INFO - Skipping duplicate: Value=2622.89 on 2025-11-03
+2025-12-01 11:29:31,209 - INFO - Skipping duplicate: Value=2631.14 on 2025-11-02
+2025-12-01 11:29:31,210 - INFO - Skipping duplicate: Value=2600.38 on 2025-10-30
+2025-12-01 11:29:31,210 - INFO - ==================================================
+2025-12-01 11:29:31,211 - INFO - Scraping Complete!
+2025-12-01 11:29:31,211 - INFO - Total scraped: 22
+2025-12-01 11:29:31,211 - INFO - Inserted: 0
+2025-12-01 11:29:31,211 - INFO - Skipped (duplicates): 22
+2025-12-01 11:29:31,212 - INFO - ==================================================
+2025-12-01 11:29:31,212 - INFO - Database connection closed
+2025-12-01 12:38:49,971 - INFO - ============================================================
+2025-12-01 12:38:49,971 - INFO - Starting ShareSansar FULL scraper (all pages, full date range)
+2025-12-01 12:38:49,971 - INFO - ============================================================
+2025-12-01 12:38:50,251 - INFO - Successfully connected to PostgreSQL database
+2025-12-01 12:38:50,251 - INFO - ====== WebDriver manager ======
+2025-12-01 12:38:51,449 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-01 12:38:51,815 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-01 12:38:52,188 - INFO - Driver [C:\Users\newin\.wdm\drivers\chromedriver\win64\142.0.7444.175\chromedriver-win32/chromedriver.exe] found in cache
+2025-12-01 12:38:53,480 - INFO - Chrome WebDriver initialized
+2025-12-01 12:38:53,480 - INFO - Opening https://www.sharesansar.com/indices-sub-indices
+2025-12-01 12:38:58,094 - INFO - Applied date range: 2000-10-01 to 2025-12-01
+2025-12-01 12:39:00,172 - INFO - Changed 'Show entries' to 50
+2025-12-01 12:39:02,173 - INFO - Scraping page 1 ...
+2025-12-01 12:39:02,217 - INFO - Found 50 rows on this page
+2025-12-01 12:39:02,218 - INFO - Page 1: 50 records, total so far: 50
+2025-12-01 12:39:03,742 - INFO - Scraping page 2 ...
+2025-12-01 12:39:03,776 - INFO - Found 50 rows on this page
+2025-12-01 12:39:03,777 - INFO - Page 2: 50 records, total so far: 100
+2025-12-01 12:39:05,297 - INFO - Scraping page 3 ...
+2025-12-01 12:39:05,333 - INFO - Found 50 rows on this page
+2025-12-01 12:39:05,334 - INFO - Page 3: 50 records, total so far: 150
+2025-12-01 12:39:06,864 - INFO - Scraping page 4 ...
+2025-12-01 12:39:06,905 - INFO - Found 50 rows on this page
+2025-12-01 12:39:06,906 - INFO - Page 4: 50 records, total so far: 200
+2025-12-01 12:39:08,424 - INFO - Scraping page 5 ...
+2025-12-01 12:39:08,469 - INFO - Found 50 rows on this page
+2025-12-01 12:39:08,470 - INFO - Page 5: 50 records, total so far: 250
+2025-12-01 12:39:09,989 - INFO - Scraping page 6 ...
+2025-12-01 12:39:10,027 - INFO - Found 50 rows on this page
+2025-12-01 12:39:10,029 - INFO - Page 6: 50 records, total so far: 300
+2025-12-01 12:39:11,546 - INFO - Scraping page 7 ...
+2025-12-01 12:39:11,586 - INFO - Found 50 rows on this page
+2025-12-01 12:39:11,587 - INFO - Page 7: 50 records, total so far: 350
+2025-12-01 12:39:13,107 - INFO - Scraping page 8 ...
+2025-12-01 12:39:13,144 - INFO - Found 50 rows on this page
+2025-12-01 12:39:13,146 - INFO - Page 8: 50 records, total so far: 400
+2025-12-01 12:39:14,661 - INFO - Scraping page 9 ...
+2025-12-01 12:39:14,710 - INFO - Found 50 rows on this page
+2025-12-01 12:39:14,711 - INFO - Page 9: 50 records, total so far: 450
+2025-12-01 12:39:16,228 - INFO - Scraping page 10 ...
+2025-12-01 12:39:16,265 - INFO - Found 50 rows on this page
+2025-12-01 12:39:16,266 - INFO - Page 10: 50 records, total so far: 500
+2025-12-01 12:39:17,783 - INFO - Scraping page 11 ...
+2025-12-01 12:39:17,835 - INFO - Found 50 rows on this page
+2025-12-01 12:39:17,836 - INFO - Page 11: 50 records, total so far: 550
+2025-12-01 12:39:19,354 - INFO - Scraping page 12 ...
+2025-12-01 12:39:19,404 - INFO - Found 50 rows on this page
+2025-12-01 12:39:19,405 - INFO - Page 12: 50 records, total so far: 600
+2025-12-01 12:39:20,920 - INFO - Scraping page 13 ...
+2025-12-01 12:39:20,968 - INFO - Found 50 rows on this page
+2025-12-01 12:39:20,970 - INFO - Page 13: 50 records, total so far: 650
+2025-12-01 12:39:22,492 - INFO - Scraping page 14 ...
+2025-12-01 12:39:22,542 - INFO - Found 50 rows on this page
+2025-12-01 12:39:22,543 - INFO - Page 14: 50 records, total so far: 700
+2025-12-01 12:39:24,062 - INFO - Scraping page 15 ...
+2025-12-01 12:39:24,109 - INFO - Found 50 rows on this page
+2025-12-01 12:39:24,110 - INFO - Page 15: 50 records, total so far: 750
+2025-12-01 12:39:25,632 - INFO - Scraping page 16 ...
+2025-12-01 12:39:25,680 - INFO - Found 50 rows on this page
+2025-12-01 12:39:25,681 - INFO - Page 16: 50 records, total so far: 800
+2025-12-01 12:39:27,204 - INFO - Scraping page 17 ...
+2025-12-01 12:39:27,251 - INFO - Found 50 rows on this page
+2025-12-01 12:39:27,253 - INFO - Page 17: 50 records, total so far: 850
+2025-12-01 12:39:28,771 - INFO - Scraping page 18 ...
+2025-12-01 12:39:28,819 - INFO - Found 50 rows on this page
+2025-12-01 12:39:28,821 - INFO - Page 18: 50 records, total so far: 900
+2025-12-01 12:39:30,340 - INFO - Scraping page 19 ...
+2025-12-01 12:39:30,391 - INFO - Found 50 rows on this page
+2025-12-01 12:39:30,392 - INFO - Page 19: 50 records, total so far: 950
+2025-12-01 12:39:31,911 - INFO - Scraping page 20 ...
+2025-12-01 12:39:31,963 - INFO - Found 50 rows on this page
+2025-12-01 12:39:31,964 - INFO - Page 20: 50 records, total so far: 1000
+2025-12-01 12:39:33,483 - INFO - Scraping page 21 ...
+2025-12-01 12:39:33,541 - INFO - Found 50 rows on this page
+2025-12-01 12:39:33,542 - INFO - Page 21: 50 records, total so far: 1050
+2025-12-01 12:39:35,063 - INFO - Scraping page 22 ...
+2025-12-01 12:39:35,115 - INFO - Found 50 rows on this page
+2025-12-01 12:39:35,116 - INFO - Page 22: 50 records, total so far: 1100
+2025-12-01 12:39:36,635 - INFO - Scraping page 23 ...
+2025-12-01 12:39:36,690 - INFO - Found 50 rows on this page
+2025-12-01 12:39:36,692 - INFO - Page 23: 50 records, total so far: 1150
+2025-12-01 12:39:38,212 - INFO - Scraping page 24 ...
+2025-12-01 12:39:38,264 - INFO - Found 50 rows on this page
+2025-12-01 12:39:38,265 - INFO - Page 24: 50 records, total so far: 1200
+2025-12-01 12:39:39,787 - INFO - Scraping page 25 ...
+2025-12-01 12:39:39,840 - INFO - Found 50 rows on this page
+2025-12-01 12:39:39,842 - INFO - Page 25: 50 records, total so far: 1250
+2025-12-01 12:39:41,365 - INFO - Scraping page 26 ...
+2025-12-01 12:39:41,407 - INFO - Found 50 rows on this page
+2025-12-01 12:39:41,409 - INFO - Page 26: 50 records, total so far: 1300
+2025-12-01 12:39:42,924 - INFO - Scraping page 27 ...
+2025-12-01 12:39:42,970 - INFO - Found 50 rows on this page
+2025-12-01 12:39:42,972 - INFO - Page 27: 50 records, total so far: 1350
+2025-12-01 12:39:44,492 - INFO - Scraping page 28 ...
+2025-12-01 12:39:44,536 - INFO - Found 50 rows on this page
+2025-12-01 12:39:44,538 - INFO - Page 28: 50 records, total so far: 1400
+2025-12-01 12:39:46,055 - INFO - Scraping page 29 ...
+2025-12-01 12:39:46,100 - INFO - Found 50 rows on this page
+2025-12-01 12:39:46,102 - INFO - Page 29: 50 records, total so far: 1450
+2025-12-01 12:39:47,626 - INFO - Scraping page 30 ...
+2025-12-01 12:39:47,660 - INFO - Found 50 rows on this page
+2025-12-01 12:39:47,661 - INFO - Page 30: 50 records, total so far: 1500
+2025-12-01 12:39:49,175 - INFO - Scraping page 31 ...
+2025-12-01 12:39:49,214 - INFO - Found 50 rows on this page
+2025-12-01 12:39:49,215 - INFO - Page 31: 50 records, total so far: 1550
+2025-12-01 12:39:50,734 - INFO - Scraping page 32 ...
+2025-12-01 12:39:50,775 - INFO - Found 50 rows on this page
+2025-12-01 12:39:50,776 - INFO - Page 32: 50 records, total so far: 1600
+2025-12-01 12:39:52,292 - INFO - Scraping page 33 ...
+2025-12-01 12:39:52,341 - INFO - Found 50 rows on this page
+2025-12-01 12:39:52,343 - INFO - Page 33: 50 records, total so far: 1650
+2025-12-01 12:39:53,866 - INFO - Scraping page 34 ...
+2025-12-01 12:39:53,918 - INFO - Found 50 rows on this page
+2025-12-01 12:39:53,919 - INFO - Page 34: 50 records, total so far: 1700
+2025-12-01 12:39:55,437 - INFO - Scraping page 35 ...
+2025-12-01 12:39:55,534 - INFO - Found 50 rows on this page
+2025-12-01 12:39:55,535 - INFO - Page 35: 50 records, total so far: 1750
+2025-12-01 12:39:57,058 - INFO - Scraping page 36 ...
+2025-12-01 12:39:57,111 - INFO - Found 50 rows on this page
+2025-12-01 12:39:57,112 - INFO - Page 36: 50 records, total so far: 1800
+2025-12-01 12:39:58,634 - INFO - Scraping page 37 ...
+2025-12-01 12:39:58,682 - INFO - Found 50 rows on this page
+2025-12-01 12:39:58,683 - INFO - Page 37: 50 records, total so far: 1850
+2025-12-01 12:40:00,213 - INFO - Scraping page 38 ...
+2025-12-01 12:40:00,251 - INFO - Found 50 rows on this page
+2025-12-01 12:40:00,253 - INFO - Page 38: 50 records, total so far: 1900
+2025-12-01 12:40:01,770 - INFO - Scraping page 39 ...
+2025-12-01 12:40:01,813 - INFO - Found 50 rows on this page
+2025-12-01 12:40:01,815 - INFO - Page 39: 50 records, total so far: 1950
+2025-12-01 12:40:03,331 - INFO - Scraping page 40 ...
+2025-12-01 12:40:03,365 - INFO - Found 50 rows on this page
+2025-12-01 12:40:03,366 - INFO - Page 40: 50 records, total so far: 2000
+2025-12-01 12:40:04,883 - INFO - Scraping page 41 ...
+2025-12-01 12:40:04,933 - INFO - Found 50 rows on this page
+2025-12-01 12:40:04,934 - INFO - Page 41: 50 records, total so far: 2050
+2025-12-01 12:40:06,451 - INFO - Scraping page 42 ...
+2025-12-01 12:40:06,498 - INFO - Found 50 rows on this page
+2025-12-01 12:40:06,499 - INFO - Page 42: 50 records, total so far: 2100
+2025-12-01 12:40:08,019 - INFO - Scraping page 43 ...
+2025-12-01 12:40:08,069 - INFO - Found 50 rows on this page
+2025-12-01 12:40:08,070 - INFO - Page 43: 50 records, total so far: 2150
+2025-12-01 12:40:09,591 - INFO - Scraping page 44 ...
+2025-12-01 12:40:09,642 - INFO - Found 50 rows on this page
+2025-12-01 12:40:09,643 - INFO - Page 44: 50 records, total so far: 2200
+2025-12-01 12:40:11,158 - INFO - Scraping page 45 ...
+2025-12-01 12:40:11,205 - INFO - Found 50 rows on this page
+2025-12-01 12:40:11,207 - INFO - Page 45: 50 records, total so far: 2250
+2025-12-01 12:40:12,725 - INFO - Scraping page 46 ...
+2025-12-01 12:40:12,777 - INFO - Found 50 rows on this page
+2025-12-01 12:40:12,778 - INFO - Page 46: 50 records, total so far: 2300
+2025-12-01 12:40:14,296 - INFO - Scraping page 47 ...
+2025-12-01 12:40:14,346 - INFO - Found 50 rows on this page
+2025-12-01 12:40:14,348 - INFO - Page 47: 50 records, total so far: 2350
+2025-12-01 12:40:15,868 - INFO - Scraping page 48 ...
+2025-12-01 12:40:15,920 - INFO - Found 50 rows on this page
+2025-12-01 12:40:15,922 - INFO - Page 48: 50 records, total so far: 2400
+2025-12-01 12:40:17,439 - INFO - Scraping page 49 ...
+2025-12-01 12:40:17,492 - INFO - Found 50 rows on this page
+2025-12-01 12:40:17,493 - INFO - Page 49: 50 records, total so far: 2450
+2025-12-01 12:40:19,674 - INFO - Browser closed
+2025-12-01 12:40:19,674 - ERROR - Error: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=142.0.7444.176); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0xa64103
+	0xa64144
+	0x86e71d
+	0x875493
+	0x877b04
+	0x8ffe34
+	0x8dc90c
+	0x8fee17
+	0x8dc706
+	0x8ada30
+	0x8aed54
+	0xcd57b4
+	0xcd098a
+	0xa8c392
+	0xa7c4c8
+	0xa8324d
+	0xa6c478
+	0xa6c63c
+	0xa567ca
+	0x75ab7ba9
+	0x7716c3ab
+	0x7716c32f
+
+2025-12-01 12:40:19,676 - INFO - Database connection closed
+2025-12-01 12:47:59,474 - INFO - ============================================================
+2025-12-01 12:47:59,474 - INFO - Starting ShareSansar FULL scraper (all pages, full date range)
+2025-12-01 12:47:59,474 - INFO - ============================================================
+2025-12-01 12:47:59,617 - INFO - Successfully connected to PostgreSQL database
+2025-12-01 12:47:59,618 - INFO - ====== WebDriver manager ======
+2025-12-01 12:48:00,819 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-01 12:48:01,193 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-01 12:48:01,564 - INFO - Driver [C:\Users\newin\.wdm\drivers\chromedriver\win64\142.0.7444.175\chromedriver-win32/chromedriver.exe] found in cache
+2025-12-01 12:48:02,769 - INFO - Chrome WebDriver initialized
+2025-12-01 12:48:02,770 - INFO - Opening https://www.sharesansar.com/indices-sub-indices
+2025-12-01 12:48:05,012 - INFO - Applied date range 2011-03-27 to 2025-12-01
+2025-12-01 12:48:07,075 - INFO - Changed 'Show entries' to 50
+2025-12-01 12:48:09,076 - INFO - Scraping page 1 ...
+2025-12-01 12:48:09,099 - INFO - Info: Showing 1 to 50 of 3,356 entries
+2025-12-01 12:48:09,133 - INFO - Found 50 rows on this page
+2025-12-01 12:48:09,134 - INFO - Page 1: 50 records, total so far: 50
+2025-12-01 12:48:09,680 - INFO - Scraping page 2 ...
+2025-12-01 12:48:09,696 - INFO - Info: Showing 51 to 100 of 3,356 entries
+2025-12-01 12:48:09,728 - INFO - Found 50 rows on this page
+2025-12-01 12:48:09,729 - INFO - Page 2: 50 records, total so far: 100
+2025-12-01 12:48:10,281 - INFO - Scraping page 3 ...
+2025-12-01 12:48:10,296 - INFO - Info: Showing 101 to 150 of 3,356 entries
+2025-12-01 12:48:10,326 - INFO - Found 50 rows on this page
+2025-12-01 12:48:10,328 - INFO - Page 3: 50 records, total so far: 150
+2025-12-01 12:48:10,863 - INFO - Scraping page 4 ...
+2025-12-01 12:48:10,873 - INFO - Info: Showing 151 to 200 of 3,356 entries
+2025-12-01 12:48:10,906 - INFO - Found 50 rows on this page
+2025-12-01 12:48:10,907 - INFO - Page 4: 50 records, total so far: 200
+2025-12-01 12:48:11,967 - INFO - Scraping page 5 ...
+2025-12-01 12:48:11,976 - INFO - Info: Showing 201 to 250 of 3,356 entries
+2025-12-01 12:48:12,010 - INFO - Found 50 rows on this page
+2025-12-01 12:48:12,011 - INFO - Page 5: 50 records, total so far: 250
+2025-12-01 12:48:12,556 - INFO - Scraping page 6 ...
+2025-12-01 12:48:12,565 - INFO - Info: Showing 251 to 300 of 3,356 entries
+2025-12-01 12:48:12,595 - INFO - Found 50 rows on this page
+2025-12-01 12:48:12,596 - INFO - Page 6: 50 records, total so far: 300
+2025-12-01 12:48:13,139 - INFO - Scraping page 7 ...
+2025-12-01 12:48:13,148 - INFO - Info: Showing 301 to 350 of 3,356 entries
+2025-12-01 12:48:13,185 - INFO - Found 50 rows on this page
+2025-12-01 12:48:13,186 - INFO - Page 7: 50 records, total so far: 350
+2025-12-01 12:48:13,722 - INFO - Scraping page 8 ...
+2025-12-01 12:48:13,737 - INFO - Info: Showing 351 to 400 of 3,356 entries
+2025-12-01 12:48:13,765 - INFO - Found 50 rows on this page
+2025-12-01 12:48:13,766 - INFO - Page 8: 50 records, total so far: 400
+2025-12-01 12:48:14,316 - INFO - Scraping page 9 ...
+2025-12-01 12:48:14,324 - INFO - Info: Showing 401 to 450 of 3,356 entries
+2025-12-01 12:48:14,361 - INFO - Found 50 rows on this page
+2025-12-01 12:48:14,362 - INFO - Page 9: 50 records, total so far: 450
+2025-12-01 12:48:14,892 - INFO - Scraping page 10 ...
+2025-12-01 12:48:14,900 - INFO - Info: Showing 451 to 500 of 3,356 entries
+2025-12-01 12:48:14,932 - INFO - Found 50 rows on this page
+2025-12-01 12:48:14,933 - INFO - Page 10: 50 records, total so far: 500
+2025-12-01 12:48:15,477 - INFO - Scraping page 11 ...
+2025-12-01 12:48:15,503 - INFO - Info: Showing 501 to 550 of 3,356 entries
+2025-12-01 12:48:15,530 - INFO - Found 50 rows on this page
+2025-12-01 12:48:15,533 - INFO - Page 11: 50 records, total so far: 550
+2025-12-01 12:48:16,061 - INFO - Scraping page 12 ...
+2025-12-01 12:48:16,070 - INFO - Info: Showing 551 to 600 of 3,356 entries
+2025-12-01 12:48:16,100 - INFO - Found 50 rows on this page
+2025-12-01 12:48:16,101 - INFO - Page 12: 50 records, total so far: 600
+2025-12-01 12:48:16,638 - INFO - Scraping page 13 ...
+2025-12-01 12:48:16,647 - INFO - Info: Showing 601 to 650 of 3,356 entries
+2025-12-01 12:48:16,678 - INFO - Found 50 rows on this page
+2025-12-01 12:48:16,679 - INFO - Page 13: 50 records, total so far: 650
+2025-12-01 12:48:17,213 - INFO - Scraping page 14 ...
+2025-12-01 12:48:17,223 - INFO - Info: Showing 651 to 700 of 3,356 entries
+2025-12-01 12:48:17,257 - INFO - Found 50 rows on this page
+2025-12-01 12:48:17,258 - INFO - Page 14: 50 records, total so far: 700
+2025-12-01 12:48:17,799 - INFO - Scraping page 15 ...
+2025-12-01 12:48:17,816 - INFO - Info: Showing 701 to 750 of 3,356 entries
+2025-12-01 12:48:17,847 - INFO - Found 50 rows on this page
+2025-12-01 12:48:17,848 - INFO - Page 15: 50 records, total so far: 750
+2025-12-01 12:48:18,391 - INFO - Scraping page 16 ...
+2025-12-01 12:48:18,402 - INFO - Info: Showing 751 to 800 of 3,356 entries
+2025-12-01 12:48:18,435 - INFO - Found 50 rows on this page
+2025-12-01 12:48:18,436 - INFO - Page 16: 50 records, total so far: 800
+2025-12-01 12:48:19,990 - INFO - Scraping page 17 ...
+2025-12-01 12:48:19,999 - INFO - Info: Showing 801 to 850 of 3,356 entries
+2025-12-01 12:48:20,036 - INFO - Found 50 rows on this page
+2025-12-01 12:48:20,037 - INFO - Page 17: 50 records, total so far: 850
+2025-12-01 12:48:20,571 - INFO - Scraping page 18 ...
+2025-12-01 12:48:20,582 - INFO - Info: Showing 851 to 900 of 3,356 entries
+2025-12-01 12:48:20,613 - INFO - Found 50 rows on this page
+2025-12-01 12:48:20,615 - INFO - Page 18: 50 records, total so far: 900
+2025-12-01 12:48:21,147 - INFO - Scraping page 19 ...
+2025-12-01 12:48:21,153 - INFO - Info: Showing 901 to 950 of 3,356 entries
+2025-12-01 12:48:21,187 - INFO - Found 50 rows on this page
+2025-12-01 12:48:21,188 - INFO - Page 19: 50 records, total so far: 950
+2025-12-01 12:48:21,722 - INFO - Scraping page 20 ...
+2025-12-01 12:48:21,733 - INFO - Info: Showing 951 to 1,000 of 3,356 entries
+2025-12-01 12:48:21,765 - INFO - Found 50 rows on this page
+2025-12-01 12:48:21,767 - INFO - Page 20: 50 records, total so far: 1000
+2025-12-01 12:48:22,330 - INFO - Scraping page 21 ...
+2025-12-01 12:48:22,337 - INFO - Info: Showing 1,001 to 1,050 of 3,356 entries
+2025-12-01 12:48:22,369 - INFO - Found 50 rows on this page
+2025-12-01 12:48:22,370 - INFO - Page 21: 50 records, total so far: 1050
+2025-12-01 12:48:22,907 - INFO - Scraping page 22 ...
+2025-12-01 12:48:22,924 - INFO - Info: Showing 1,051 to 1,100 of 3,356 entries
+2025-12-01 12:48:22,953 - INFO - Found 50 rows on this page
+2025-12-01 12:48:22,954 - INFO - Page 22: 50 records, total so far: 1100
+2025-12-01 12:48:23,490 - INFO - Scraping page 23 ...
+2025-12-01 12:48:23,504 - INFO - Info: Showing 1,101 to 1,150 of 3,356 entries
+2025-12-01 12:48:23,536 - INFO - Found 50 rows on this page
+2025-12-01 12:48:23,537 - INFO - Page 23: 50 records, total so far: 1150
+2025-12-01 12:48:24,073 - INFO - Scraping page 24 ...
+2025-12-01 12:48:24,090 - INFO - Info: Showing 1,151 to 1,200 of 3,356 entries
+2025-12-01 12:48:24,121 - INFO - Found 50 rows on this page
+2025-12-01 12:48:24,122 - INFO - Page 24: 50 records, total so far: 1200
+2025-12-01 12:48:24,657 - INFO - Scraping page 25 ...
+2025-12-01 12:48:24,665 - INFO - Info: Showing 1,201 to 1,250 of 3,356 entries
+2025-12-01 12:48:24,696 - INFO - Found 50 rows on this page
+2025-12-01 12:48:24,697 - INFO - Page 25: 50 records, total so far: 1250
+2025-12-01 12:48:25,233 - INFO - Scraping page 26 ...
+2025-12-01 12:48:25,251 - INFO - Info: Showing 1,251 to 1,300 of 3,356 entries
+2025-12-01 12:48:25,282 - INFO - Found 50 rows on this page
+2025-12-01 12:48:25,284 - INFO - Page 26: 50 records, total so far: 1300
+2025-12-01 12:48:25,818 - INFO - Scraping page 27 ...
+2025-12-01 12:48:25,826 - INFO - Info: Showing 1,301 to 1,350 of 3,356 entries
+2025-12-01 12:48:25,859 - INFO - Found 50 rows on this page
+2025-12-01 12:48:25,860 - INFO - Page 27: 50 records, total so far: 1350
+2025-12-01 12:48:26,392 - INFO - Scraping page 28 ...
+2025-12-01 12:48:26,402 - INFO - Info: Showing 1,351 to 1,400 of 3,356 entries
+2025-12-01 12:48:26,435 - INFO - Found 50 rows on this page
+2025-12-01 12:48:26,436 - INFO - Page 28: 50 records, total so far: 1400
+2025-12-01 12:48:26,984 - INFO - Scraping page 29 ...
+2025-12-01 12:48:26,990 - INFO - Info: Showing 1,401 to 1,450 of 3,356 entries
+2025-12-01 12:48:27,022 - INFO - Found 50 rows on this page
+2025-12-01 12:48:27,023 - INFO - Page 29: 50 records, total so far: 1450
+2025-12-01 12:48:27,562 - INFO - Scraping page 30 ...
+2025-12-01 12:48:27,581 - INFO - Info: Showing 1,451 to 1,500 of 3,356 entries
+2025-12-01 12:48:27,611 - INFO - Found 50 rows on this page
+2025-12-01 12:48:27,612 - INFO - Page 30: 50 records, total so far: 1500
+2025-12-01 12:48:28,146 - INFO - Scraping page 31 ...
+2025-12-01 12:48:28,156 - INFO - Info: Showing 1,501 to 1,550 of 3,356 entries
+2025-12-01 12:48:28,212 - INFO - Found 50 rows on this page
+2025-12-01 12:48:28,214 - INFO - Page 31: 50 records, total so far: 1550
+2025-12-01 12:48:28,746 - INFO - Scraping page 32 ...
+2025-12-01 12:48:28,763 - INFO - Info: Showing 1,551 to 1,600 of 3,356 entries
+2025-12-01 12:48:28,795 - INFO - Found 50 rows on this page
+2025-12-01 12:48:28,797 - INFO - Page 32: 50 records, total so far: 1600
+2025-12-01 12:48:29,331 - INFO - Scraping page 33 ...
+2025-12-01 12:48:29,340 - INFO - Info: Showing 1,601 to 1,650 of 3,356 entries
+2025-12-01 12:48:29,372 - INFO - Found 50 rows on this page
+2025-12-01 12:48:29,373 - INFO - Page 33: 50 records, total so far: 1650
+2025-12-01 12:48:29,908 - INFO - Scraping page 34 ...
+2025-12-01 12:48:29,924 - INFO - Info: Showing 1,651 to 1,700 of 3,356 entries
+2025-12-01 12:48:29,957 - INFO - Found 50 rows on this page
+2025-12-01 12:48:29,958 - INFO - Page 34: 50 records, total so far: 1700
+2025-12-01 12:48:30,499 - INFO - Scraping page 35 ...
+2025-12-01 12:48:30,506 - INFO - Info: Showing 1,701 to 1,750 of 3,356 entries
+2025-12-01 12:48:30,541 - INFO - Found 50 rows on this page
+2025-12-01 12:48:30,542 - INFO - Page 35: 50 records, total so far: 1750
+2025-12-01 12:48:31,083 - INFO - Scraping page 36 ...
+2025-12-01 12:48:31,090 - INFO - Info: Showing 1,751 to 1,800 of 3,356 entries
+2025-12-01 12:48:31,125 - INFO - Found 50 rows on this page
+2025-12-01 12:48:31,126 - INFO - Page 36: 50 records, total so far: 1800
+2025-12-01 12:48:31,657 - INFO - Scraping page 37 ...
+2025-12-01 12:48:31,664 - INFO - Info: Showing 1,801 to 1,850 of 3,356 entries
+2025-12-01 12:48:31,702 - INFO - Found 50 rows on this page
+2025-12-01 12:48:31,703 - INFO - Page 37: 50 records, total so far: 1850
+2025-12-01 12:48:32,238 - INFO - Scraping page 38 ...
+2025-12-01 12:48:32,255 - INFO - Info: Showing 1,851 to 1,900 of 3,356 entries
+2025-12-01 12:48:32,285 - INFO - Found 50 rows on this page
+2025-12-01 12:48:32,287 - INFO - Page 38: 50 records, total so far: 1900
+2025-12-01 12:48:32,821 - INFO - Scraping page 39 ...
+2025-12-01 12:48:32,830 - INFO - Info: Showing 1,901 to 1,950 of 3,356 entries
+2025-12-01 12:48:32,865 - INFO - Found 50 rows on this page
+2025-12-01 12:48:32,866 - INFO - Page 39: 50 records, total so far: 1950
+2025-12-01 12:48:33,396 - INFO - Scraping page 40 ...
+2025-12-01 12:48:33,406 - INFO - Info: Showing 1,951 to 2,000 of 3,356 entries
+2025-12-01 12:48:33,441 - INFO - Found 50 rows on this page
+2025-12-01 12:48:33,442 - INFO - Page 40: 50 records, total so far: 2000
+2025-12-01 12:48:33,979 - INFO - Scraping page 41 ...
+2025-12-01 12:48:33,994 - INFO - Info: Showing 2,001 to 2,050 of 3,356 entries
+2025-12-01 12:48:34,024 - INFO - Found 50 rows on this page
+2025-12-01 12:48:34,027 - INFO - Page 41: 50 records, total so far: 2050
+2025-12-01 12:48:34,566 - INFO - Scraping page 42 ...
+2025-12-01 12:48:34,579 - INFO - Info: Showing 2,051 to 2,100 of 3,356 entries
+2025-12-01 12:48:34,608 - INFO - Found 50 rows on this page
+2025-12-01 12:48:34,609 - INFO - Page 42: 50 records, total so far: 2100
+2025-12-01 12:48:35,139 - INFO - Scraping page 43 ...
+2025-12-01 12:48:35,150 - INFO - Info: Showing 2,101 to 2,150 of 3,356 entries
+2025-12-01 12:48:35,183 - INFO - Found 50 rows on this page
+2025-12-01 12:48:35,185 - INFO - Page 43: 50 records, total so far: 2150
+2025-12-01 12:48:35,719 - INFO - Scraping page 44 ...
+2025-12-01 12:48:35,728 - INFO - Info: Showing 2,151 to 2,200 of 3,356 entries
+2025-12-01 12:48:35,765 - INFO - Found 50 rows on this page
+2025-12-01 12:48:35,767 - INFO - Page 44: 50 records, total so far: 2200
+2025-12-01 12:48:36,302 - INFO - Scraping page 45 ...
+2025-12-01 12:48:36,310 - INFO - Info: Showing 2,201 to 2,250 of 3,356 entries
+2025-12-01 12:48:36,341 - INFO - Found 50 rows on this page
+2025-12-01 12:48:36,342 - INFO - Page 45: 50 records, total so far: 2250
+2025-12-01 12:48:36,878 - INFO - Scraping page 46 ...
+2025-12-01 12:48:36,887 - INFO - Info: Showing 2,251 to 2,300 of 3,356 entries
+2025-12-01 12:48:36,917 - INFO - Found 50 rows on this page
+2025-12-01 12:48:36,919 - INFO - Page 46: 50 records, total so far: 2300
+2025-12-01 12:48:37,962 - INFO - Scraping page 47 ...
+2025-12-01 12:48:37,976 - INFO - Info: Showing 2,301 to 2,350 of 3,356 entries
+2025-12-01 12:48:38,009 - INFO - Found 50 rows on this page
+2025-12-01 12:48:38,011 - INFO - Page 47: 50 records, total so far: 2350
+2025-12-01 12:48:38,549 - INFO - Scraping page 48 ...
+2025-12-01 12:48:38,562 - INFO - Info: Showing 2,351 to 2,400 of 3,356 entries
+2025-12-01 12:48:38,593 - INFO - Found 50 rows on this page
+2025-12-01 12:48:38,595 - INFO - Page 48: 50 records, total so far: 2400
+2025-12-01 12:48:39,636 - INFO - Scraping page 49 ...
+2025-12-01 12:48:39,644 - INFO - Info: Showing 2,401 to 2,450 of 3,356 entries
+2025-12-01 12:48:39,677 - INFO - Found 50 rows on this page
+2025-12-01 12:48:39,678 - INFO - Page 49: 50 records, total so far: 2450
+2025-12-01 12:48:40,218 - INFO - Scraping page 50 ...
+2025-12-01 12:48:40,232 - INFO - Info: Showing 2,451 to 2,500 of 3,356 entries
+2025-12-01 12:48:40,261 - INFO - Found 50 rows on this page
+2025-12-01 12:48:40,262 - INFO - Page 50: 50 records, total so far: 2500
+2025-12-01 12:48:41,333 - INFO - Scraping page 51 ...
+2025-12-01 12:48:41,342 - INFO - Info: Showing 2,501 to 2,550 of 3,356 entries
+2025-12-01 12:48:41,374 - INFO - Found 50 rows on this page
+2025-12-01 12:48:41,375 - INFO - Page 51: 50 records, total so far: 2550
+2025-12-01 12:48:42,416 - INFO - Scraping page 52 ...
+2025-12-01 12:48:42,427 - INFO - Info: Showing 2,551 to 2,600 of 3,356 entries
+2025-12-01 12:48:42,464 - INFO - Found 50 rows on this page
+2025-12-01 12:48:42,467 - INFO - Page 52: 50 records, total so far: 2600
+2025-12-01 12:48:43,005 - INFO - Scraping page 53 ...
+2025-12-01 12:48:43,021 - INFO - Info: Showing 2,601 to 2,650 of 3,356 entries
+2025-12-01 12:48:43,051 - INFO - Found 50 rows on this page
+2025-12-01 12:48:43,053 - INFO - Page 53: 50 records, total so far: 2650
+2025-12-01 12:48:43,590 - INFO - Scraping page 54 ...
+2025-12-01 12:48:43,603 - INFO - Info: Showing 2,651 to 2,700 of 3,356 entries
+2025-12-01 12:48:43,655 - INFO - Found 50 rows on this page
+2025-12-01 12:48:43,658 - INFO - Page 54: 50 records, total so far: 2700
+2025-12-01 12:48:44,201 - INFO - Scraping page 55 ...
+2025-12-01 12:48:44,208 - INFO - Info: Showing 2,701 to 2,750 of 3,356 entries
+2025-12-01 12:48:44,246 - INFO - Found 50 rows on this page
+2025-12-01 12:48:44,247 - INFO - Page 55: 50 records, total so far: 2750
+2025-12-01 12:48:45,295 - INFO - Scraping page 56 ...
+2025-12-01 12:48:45,306 - INFO - Info: Showing 2,751 to 2,800 of 3,356 entries
+2025-12-01 12:48:45,338 - INFO - Found 50 rows on this page
+2025-12-01 12:48:45,339 - INFO - Page 56: 50 records, total so far: 2800
+2025-12-01 12:48:45,884 - INFO - Scraping page 57 ...
+2025-12-01 12:48:45,904 - INFO - Info: Showing 2,801 to 2,850 of 3,356 entries
+2025-12-01 12:48:45,936 - INFO - Found 50 rows on this page
+2025-12-01 12:48:45,938 - INFO - Page 57: 50 records, total so far: 2850
+2025-12-01 12:48:46,984 - INFO - Scraping page 58 ...
+2025-12-01 12:48:47,003 - INFO - Info: Showing 2,851 to 2,900 of 3,356 entries
+2025-12-01 12:48:47,056 - INFO - Found 50 rows on this page
+2025-12-01 12:48:47,059 - INFO - Page 58: 50 records, total so far: 2900
+2025-12-01 12:48:47,596 - INFO - Scraping page 59 ...
+2025-12-01 12:48:47,610 - INFO - Info: Showing 2,901 to 2,950 of 3,356 entries
+2025-12-01 12:48:47,649 - INFO - Found 50 rows on this page
+2025-12-01 12:48:47,651 - INFO - Page 59: 50 records, total so far: 2950
+2025-12-01 12:48:48,694 - INFO - Scraping page 60 ...
+2025-12-01 12:48:48,706 - INFO - Info: Showing 2,951 to 3,000 of 3,356 entries
+2025-12-01 12:48:48,738 - INFO - Found 50 rows on this page
+2025-12-01 12:48:48,739 - INFO - Page 60: 50 records, total so far: 3000
+2025-12-01 12:48:49,270 - INFO - Scraping page 61 ...
+2025-12-01 12:48:49,279 - INFO - Info: Showing 3,001 to 3,050 of 3,356 entries
+2025-12-01 12:48:49,309 - INFO - Found 50 rows on this page
+2025-12-01 12:48:49,310 - INFO - Page 61: 50 records, total so far: 3050
+2025-12-01 12:48:49,854 - INFO - Scraping page 62 ...
+2025-12-01 12:48:49,876 - INFO - Info: Showing 3,051 to 3,100 of 3,356 entries
+2025-12-01 12:48:49,939 - INFO - Found 50 rows on this page
+2025-12-01 12:48:49,941 - INFO - Page 62: 50 records, total so far: 3100
+2025-12-01 12:48:50,495 - INFO - Scraping page 63 ...
+2025-12-01 12:48:50,502 - INFO - Info: Showing 3,101 to 3,150 of 3,356 entries
+2025-12-01 12:48:50,536 - INFO - Found 50 rows on this page
+2025-12-01 12:48:50,538 - INFO - Page 63: 50 records, total so far: 3150
+2025-12-01 12:48:51,585 - INFO - Scraping page 64 ...
+2025-12-01 12:48:51,606 - INFO - Info: Showing 3,151 to 3,200 of 3,356 entries
+2025-12-01 12:48:51,640 - INFO - Found 50 rows on this page
+2025-12-01 12:48:51,641 - INFO - Page 64: 50 records, total so far: 3200
+2025-12-01 12:48:52,175 - INFO - Scraping page 65 ...
+2025-12-01 12:48:52,184 - INFO - Info: Showing 3,201 to 3,250 of 3,356 entries
+2025-12-01 12:48:52,223 - INFO - Found 50 rows on this page
+2025-12-01 12:48:52,226 - INFO - Page 65: 50 records, total so far: 3250
+2025-12-01 12:48:53,278 - INFO - Scraping page 66 ...
+2025-12-01 12:48:53,294 - INFO - Info: Showing 3,251 to 3,300 of 3,356 entries
+2025-12-01 12:48:53,351 - INFO - Found 50 rows on this page
+2025-12-01 12:48:53,353 - INFO - Page 66: 50 records, total so far: 3300
+2025-12-01 12:48:53,898 - INFO - Scraping page 67 ...
+2025-12-01 12:48:53,908 - INFO - Info: Showing 3,301 to 3,350 of 3,356 entries
+2025-12-01 12:48:53,944 - INFO - Found 50 rows on this page
+2025-12-01 12:48:53,945 - INFO - Page 67: 50 records, total so far: 3350
+2025-12-01 12:48:54,478 - INFO - Scraping page 68 ...
+2025-12-01 12:48:54,518 - INFO - Info: Showing 3,351 to 3,356 of 3,356 entries
+2025-12-01 12:48:54,545 - INFO - Found 6 rows on this page
+2025-12-01 12:48:54,546 - INFO - Page 68: 6 records, total so far: 3356
+2025-12-01 12:48:54,554 - INFO - Next button is disabled – reached last page.
+2025-12-01 12:48:54,556 - INFO - Total records scraped from all pages: 3356
+2025-12-01 12:48:56,653 - INFO - Browser closed
+2025-12-01 12:48:56,654 - INFO - Inserting 3356 records into database...
+2025-12-01 12:48:59,278 - INFO - ============================================================
+2025-12-01 12:48:59,279 - INFO - Scraping Complete!
+2025-12-01 12:48:59,279 - INFO - Total scraped: 3356
+2025-12-01 12:48:59,279 - INFO - Inserted: 3334
+2025-12-01 12:48:59,279 - INFO - Skipped (duplicates): 22
+2025-12-01 12:48:59,279 - INFO - ============================================================
+2025-12-01 12:48:59,279 - INFO - Database connection closed
+2025-12-01 12:52:05,634 - INFO - ============================================================
+2025-12-01 12:52:05,635 - INFO - Starting ShareSansar FULL scraper (all pages, full date range)
+2025-12-01 12:52:05,635 - INFO - ============================================================
+2025-12-01 12:52:05,780 - INFO - Successfully connected to PostgreSQL database
+2025-12-01 12:52:05,780 - INFO - ====== WebDriver manager ======
+2025-12-01 12:52:07,254 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-01 12:52:07,615 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-01 12:52:07,996 - INFO - Driver [C:\Users\newin\.wdm\drivers\chromedriver\win64\142.0.7444.175\chromedriver-win32/chromedriver.exe] found in cache
+2025-12-01 12:52:09,199 - INFO - Chrome WebDriver initialized
+2025-12-01 12:52:09,199 - INFO - Opening https://www.sharesansar.com/indices-sub-indices
+2025-12-01 12:52:11,469 - INFO - Applied date range 2011-03-27 to 2025-12-01
+2025-12-01 12:52:13,544 - INFO - Changed 'Show entries' to 50
+2025-12-01 12:52:15,545 - INFO - Scraping page 1 ...
+2025-12-01 12:52:15,567 - INFO - Info: Showing 1 to 50 of 3,356 entries
+2025-12-01 12:52:15,603 - INFO - Found 50 rows on this page
+2025-12-01 12:52:15,604 - INFO - Page 1: 50 records, total so far: 50
+2025-12-01 12:52:16,145 - INFO - Scraping page 2 ...
+2025-12-01 12:52:16,155 - INFO - Info: Showing 51 to 100 of 3,356 entries
+2025-12-01 12:52:16,185 - INFO - Found 50 rows on this page
+2025-12-01 12:52:16,189 - INFO - Page 2: 50 records, total so far: 100
+2025-12-01 12:52:16,741 - INFO - Scraping page 3 ...
+2025-12-01 12:52:16,752 - INFO - Info: Showing 101 to 150 of 3,356 entries
+2025-12-01 12:52:16,785 - INFO - Found 50 rows on this page
+2025-12-01 12:52:16,787 - INFO - Page 3: 50 records, total so far: 150
+2025-12-01 12:52:17,321 - INFO - Scraping page 4 ...
+2025-12-01 12:52:17,331 - INFO - Info: Showing 151 to 200 of 3,356 entries
+2025-12-01 12:52:17,362 - INFO - Found 50 rows on this page
+2025-12-01 12:52:17,363 - INFO - Page 4: 50 records, total so far: 200
+2025-12-01 12:52:17,896 - INFO - Scraping page 5 ...
+2025-12-01 12:52:17,905 - INFO - Info: Showing 201 to 250 of 3,356 entries
+2025-12-01 12:52:17,940 - INFO - Found 50 rows on this page
+2025-12-01 12:52:17,942 - INFO - Page 5: 50 records, total so far: 250
+2025-12-01 12:52:18,988 - INFO - Scraping page 6 ...
+2025-12-01 12:52:18,999 - INFO - Info: Showing 251 to 300 of 3,356 entries
+2025-12-01 12:52:19,031 - INFO - Found 50 rows on this page
+2025-12-01 12:52:19,033 - INFO - Page 6: 50 records, total so far: 300
+2025-12-01 12:52:19,573 - INFO - Scraping page 7 ...
+2025-12-01 12:52:19,583 - INFO - Info: Showing 301 to 350 of 3,356 entries
+2025-12-01 12:52:19,616 - INFO - Found 50 rows on this page
+2025-12-01 12:52:19,618 - INFO - Page 7: 50 records, total so far: 350
+2025-12-01 12:52:20,167 - INFO - Scraping page 8 ...
+2025-12-01 12:52:20,174 - INFO - Info: Showing 351 to 400 of 3,356 entries
+2025-12-01 12:52:20,204 - INFO - Found 50 rows on this page
+2025-12-01 12:52:20,205 - INFO - Page 8: 50 records, total so far: 400
+2025-12-01 12:52:20,734 - INFO - Scraping page 9 ...
+2025-12-01 12:52:20,741 - INFO - Info: Showing 401 to 450 of 3,356 entries
+2025-12-01 12:52:20,781 - INFO - Found 50 rows on this page
+2025-12-01 12:52:20,782 - INFO - Page 9: 50 records, total so far: 450
+2025-12-01 12:52:21,314 - INFO - Scraping page 10 ...
+2025-12-01 12:52:21,326 - INFO - Info: Showing 451 to 500 of 3,356 entries
+2025-12-01 12:52:21,359 - INFO - Found 50 rows on this page
+2025-12-01 12:52:21,360 - INFO - Page 10: 50 records, total so far: 500
+2025-12-01 12:52:21,899 - INFO - Scraping page 11 ...
+2025-12-01 12:52:21,906 - INFO - Info: Showing 501 to 550 of 3,356 entries
+2025-12-01 12:52:21,939 - INFO - Found 50 rows on this page
+2025-12-01 12:52:21,941 - INFO - Page 11: 50 records, total so far: 550
+2025-12-01 12:52:22,474 - INFO - Scraping page 12 ...
+2025-12-01 12:52:22,486 - INFO - Info: Showing 551 to 600 of 3,356 entries
+2025-12-01 12:52:22,518 - INFO - Found 50 rows on this page
+2025-12-01 12:52:22,521 - INFO - Page 12: 50 records, total so far: 600
+2025-12-01 12:52:23,055 - INFO - Scraping page 13 ...
+2025-12-01 12:52:23,066 - INFO - Info: Showing 601 to 650 of 3,356 entries
+2025-12-01 12:52:23,099 - INFO - Found 50 rows on this page
+2025-12-01 12:52:23,100 - INFO - Page 13: 50 records, total so far: 650
+2025-12-01 12:52:23,633 - INFO - Scraping page 14 ...
+2025-12-01 12:52:23,645 - INFO - Info: Showing 651 to 700 of 3,356 entries
+2025-12-01 12:52:23,678 - INFO - Found 50 rows on this page
+2025-12-01 12:52:23,680 - INFO - Page 14: 50 records, total so far: 700
+2025-12-01 12:52:24,215 - INFO - Scraping page 15 ...
+2025-12-01 12:52:24,223 - INFO - Info: Showing 701 to 750 of 3,356 entries
+2025-12-01 12:52:24,252 - INFO - Found 50 rows on this page
+2025-12-01 12:52:24,254 - INFO - Page 15: 50 records, total so far: 750
+2025-12-01 12:52:24,780 - INFO - Scraping page 16 ...
+2025-12-01 12:52:24,792 - INFO - Info: Showing 751 to 800 of 3,356 entries
+2025-12-01 12:52:24,826 - INFO - Found 50 rows on this page
+2025-12-01 12:52:24,827 - INFO - Page 16: 50 records, total so far: 800
+2025-12-01 12:52:25,371 - INFO - Scraping page 17 ...
+2025-12-01 12:52:25,384 - INFO - Info: Showing 801 to 850 of 3,356 entries
+2025-12-01 12:52:25,419 - INFO - Found 50 rows on this page
+2025-12-01 12:52:25,421 - INFO - Page 17: 50 records, total so far: 850
+2025-12-01 12:52:25,956 - INFO - Scraping page 18 ...
+2025-12-01 12:52:25,969 - INFO - Info: Showing 851 to 900 of 3,356 entries
+2025-12-01 12:52:26,009 - INFO - Found 50 rows on this page
+2025-12-01 12:52:26,011 - INFO - Page 18: 50 records, total so far: 900
+2025-12-01 12:52:26,555 - INFO - Scraping page 19 ...
+2025-12-01 12:52:26,564 - INFO - Info: Showing 901 to 950 of 3,356 entries
+2025-12-01 12:52:26,593 - INFO - Found 50 rows on this page
+2025-12-01 12:52:26,594 - INFO - Page 19: 50 records, total so far: 950
+2025-12-01 12:52:27,123 - INFO - Scraping page 20 ...
+2025-12-01 12:52:27,132 - INFO - Info: Showing 951 to 1,000 of 3,356 entries
+2025-12-01 12:52:27,168 - INFO - Found 50 rows on this page
+2025-12-01 12:52:27,170 - INFO - Page 20: 50 records, total so far: 1000
+2025-12-01 12:52:27,704 - INFO - Scraping page 21 ...
+2025-12-01 12:52:27,715 - INFO - Info: Showing 1,001 to 1,050 of 3,356 entries
+2025-12-01 12:52:27,751 - INFO - Found 50 rows on this page
+2025-12-01 12:52:27,753 - INFO - Page 21: 50 records, total so far: 1050
+2025-12-01 12:52:28,287 - INFO - Scraping page 22 ...
+2025-12-01 12:52:28,297 - INFO - Info: Showing 1,051 to 1,100 of 3,356 entries
+2025-12-01 12:52:28,332 - INFO - Found 50 rows on this page
+2025-12-01 12:52:28,334 - INFO - Page 22: 50 records, total so far: 1100
+2025-12-01 12:52:28,874 - INFO - Scraping page 23 ...
+2025-12-01 12:52:28,884 - INFO - Info: Showing 1,101 to 1,150 of 3,356 entries
+2025-12-01 12:52:28,920 - INFO - Found 50 rows on this page
+2025-12-01 12:52:28,921 - INFO - Page 23: 50 records, total so far: 1150
+2025-12-01 12:52:29,456 - INFO - Scraping page 24 ...
+2025-12-01 12:52:29,464 - INFO - Info: Showing 1,151 to 1,200 of 3,356 entries
+2025-12-01 12:52:29,493 - INFO - Found 50 rows on this page
+2025-12-01 12:52:29,495 - INFO - Page 24: 50 records, total so far: 1200
+2025-12-01 12:52:30,028 - INFO - Scraping page 25 ...
+2025-12-01 12:52:30,038 - INFO - Info: Showing 1,201 to 1,250 of 3,356 entries
+2025-12-01 12:52:30,069 - INFO - Found 50 rows on this page
+2025-12-01 12:52:30,071 - INFO - Page 25: 50 records, total so far: 1250
+2025-12-01 12:52:30,607 - INFO - Scraping page 26 ...
+2025-12-01 12:52:30,616 - INFO - Info: Showing 1,251 to 1,300 of 3,356 entries
+2025-12-01 12:52:30,649 - INFO - Found 50 rows on this page
+2025-12-01 12:52:30,651 - INFO - Page 26: 50 records, total so far: 1300
+2025-12-01 12:52:31,184 - INFO - Scraping page 27 ...
+2025-12-01 12:52:31,197 - INFO - Info: Showing 1,301 to 1,350 of 3,356 entries
+2025-12-01 12:52:31,231 - INFO - Found 50 rows on this page
+2025-12-01 12:52:31,233 - INFO - Page 27: 50 records, total so far: 1350
+2025-12-01 12:52:31,768 - INFO - Scraping page 28 ...
+2025-12-01 12:52:31,778 - INFO - Info: Showing 1,351 to 1,400 of 3,356 entries
+2025-12-01 12:52:31,812 - INFO - Found 50 rows on this page
+2025-12-01 12:52:31,814 - INFO - Page 28: 50 records, total so far: 1400
+2025-12-01 12:52:32,350 - INFO - Scraping page 29 ...
+2025-12-01 12:52:32,357 - INFO - Info: Showing 1,401 to 1,450 of 3,356 entries
+2025-12-01 12:52:32,387 - INFO - Found 50 rows on this page
+2025-12-01 12:52:32,389 - INFO - Page 29: 50 records, total so far: 1450
+2025-12-01 12:52:32,920 - INFO - Scraping page 30 ...
+2025-12-01 12:52:32,929 - INFO - Info: Showing 1,451 to 1,500 of 3,356 entries
+2025-12-01 12:52:32,959 - INFO - Found 50 rows on this page
+2025-12-01 12:52:32,961 - INFO - Page 30: 50 records, total so far: 1500
+2025-12-01 12:52:33,495 - INFO - Scraping page 31 ...
+2025-12-01 12:52:33,507 - INFO - Info: Showing 1,501 to 1,550 of 3,356 entries
+2025-12-01 12:52:33,542 - INFO - Found 50 rows on this page
+2025-12-01 12:52:33,543 - INFO - Page 31: 50 records, total so far: 1550
+2025-12-01 12:52:34,080 - INFO - Scraping page 32 ...
+2025-12-01 12:52:34,090 - INFO - Info: Showing 1,551 to 1,600 of 3,356 entries
+2025-12-01 12:52:34,124 - INFO - Found 50 rows on this page
+2025-12-01 12:52:34,126 - INFO - Page 32: 50 records, total so far: 1600
+2025-12-01 12:52:34,657 - INFO - Scraping page 33 ...
+2025-12-01 12:52:34,665 - INFO - Info: Showing 1,601 to 1,650 of 3,356 entries
+2025-12-01 12:52:34,702 - INFO - Found 50 rows on this page
+2025-12-01 12:52:34,703 - INFO - Page 33: 50 records, total so far: 1650
+2025-12-01 12:52:35,744 - INFO - Scraping page 34 ...
+2025-12-01 12:52:35,754 - INFO - Info: Showing 1,651 to 1,700 of 3,356 entries
+2025-12-01 12:52:35,786 - INFO - Found 50 rows on this page
+2025-12-01 12:52:35,787 - INFO - Page 34: 50 records, total so far: 1700
+2025-12-01 12:52:36,322 - INFO - Scraping page 35 ...
+2025-12-01 12:52:36,333 - INFO - Info: Showing 1,701 to 1,750 of 3,356 entries
+2025-12-01 12:52:36,369 - INFO - Found 50 rows on this page
+2025-12-01 12:52:36,371 - INFO - Page 35: 50 records, total so far: 1750
+2025-12-01 12:52:36,905 - INFO - Scraping page 36 ...
+2025-12-01 12:52:36,915 - INFO - Info: Showing 1,751 to 1,800 of 3,356 entries
+2025-12-01 12:52:36,949 - INFO - Found 50 rows on this page
+2025-12-01 12:52:36,952 - INFO - Page 36: 50 records, total so far: 1800
+2025-12-01 12:52:37,487 - INFO - Scraping page 37 ...
+2025-12-01 12:52:37,497 - INFO - Info: Showing 1,801 to 1,850 of 3,356 entries
+2025-12-01 12:52:37,534 - INFO - Found 50 rows on this page
+2025-12-01 12:52:37,536 - INFO - Page 37: 50 records, total so far: 1850
+2025-12-01 12:52:38,078 - INFO - Scraping page 38 ...
+2025-12-01 12:52:38,090 - INFO - Info: Showing 1,851 to 1,900 of 3,356 entries
+2025-12-01 12:52:38,123 - INFO - Found 50 rows on this page
+2025-12-01 12:52:38,125 - INFO - Page 38: 50 records, total so far: 1900
+2025-12-01 12:52:38,659 - INFO - Scraping page 39 ...
+2025-12-01 12:52:38,670 - INFO - Info: Showing 1,901 to 1,950 of 3,356 entries
+2025-12-01 12:52:38,707 - INFO - Found 50 rows on this page
+2025-12-01 12:52:38,709 - INFO - Page 39: 50 records, total so far: 1950
+2025-12-01 12:52:39,249 - INFO - Scraping page 40 ...
+2025-12-01 12:52:39,263 - INFO - Info: Showing 1,951 to 2,000 of 3,356 entries
+2025-12-01 12:52:39,294 - INFO - Found 50 rows on this page
+2025-12-01 12:52:39,295 - INFO - Page 40: 50 records, total so far: 2000
+2025-12-01 12:52:39,830 - INFO - Scraping page 41 ...
+2025-12-01 12:52:39,838 - INFO - Info: Showing 2,001 to 2,050 of 3,356 entries
+2025-12-01 12:52:39,866 - INFO - Found 50 rows on this page
+2025-12-01 12:52:39,868 - INFO - Page 41: 50 records, total so far: 2050
+2025-12-01 12:52:40,401 - INFO - Scraping page 42 ...
+2025-12-01 12:52:40,408 - INFO - Info: Showing 2,051 to 2,100 of 3,356 entries
+2025-12-01 12:52:40,446 - INFO - Found 50 rows on this page
+2025-12-01 12:52:40,448 - INFO - Page 42: 50 records, total so far: 2100
+2025-12-01 12:52:40,982 - INFO - Scraping page 43 ...
+2025-12-01 12:52:40,995 - INFO - Info: Showing 2,101 to 2,150 of 3,356 entries
+2025-12-01 12:52:41,025 - INFO - Found 50 rows on this page
+2025-12-01 12:52:41,026 - INFO - Page 43: 50 records, total so far: 2150
+2025-12-01 12:52:41,559 - INFO - Scraping page 44 ...
+2025-12-01 12:52:41,569 - INFO - Info: Showing 2,151 to 2,200 of 3,356 entries
+2025-12-01 12:52:41,602 - INFO - Found 50 rows on this page
+2025-12-01 12:52:41,603 - INFO - Page 44: 50 records, total so far: 2200
+2025-12-01 12:52:42,141 - INFO - Scraping page 45 ...
+2025-12-01 12:52:42,149 - INFO - Info: Showing 2,201 to 2,250 of 3,356 entries
+2025-12-01 12:52:42,178 - INFO - Found 50 rows on this page
+2025-12-01 12:52:42,180 - INFO - Page 45: 50 records, total so far: 2250
+2025-12-01 12:52:42,710 - INFO - Scraping page 46 ...
+2025-12-01 12:52:42,717 - INFO - Info: Showing 2,251 to 2,300 of 3,356 entries
+2025-12-01 12:52:42,759 - INFO - Found 50 rows on this page
+2025-12-01 12:52:42,760 - INFO - Page 46: 50 records, total so far: 2300
+2025-12-01 12:52:43,293 - INFO - Scraping page 47 ...
+2025-12-01 12:52:43,304 - INFO - Info: Showing 2,301 to 2,350 of 3,356 entries
+2025-12-01 12:52:43,339 - INFO - Found 50 rows on this page
+2025-12-01 12:52:43,341 - INFO - Page 47: 50 records, total so far: 2350
+2025-12-01 12:52:43,877 - INFO - Scraping page 48 ...
+2025-12-01 12:52:43,886 - INFO - Info: Showing 2,351 to 2,400 of 3,356 entries
+2025-12-01 12:52:43,921 - INFO - Found 50 rows on this page
+2025-12-01 12:52:43,922 - INFO - Page 48: 50 records, total so far: 2400
+2025-12-01 12:52:44,456 - INFO - Scraping page 49 ...
+2025-12-01 12:52:44,466 - INFO - Info: Showing 2,401 to 2,450 of 3,356 entries
+2025-12-01 12:52:44,501 - INFO - Found 50 rows on this page
+2025-12-01 12:52:44,502 - INFO - Page 49: 50 records, total so far: 2450
+2025-12-01 12:52:45,037 - INFO - Scraping page 50 ...
+2025-12-01 12:52:45,047 - INFO - Info: Showing 2,451 to 2,500 of 3,356 entries
+2025-12-01 12:52:45,082 - INFO - Found 50 rows on this page
+2025-12-01 12:52:45,083 - INFO - Page 50: 50 records, total so far: 2500
+2025-12-01 12:52:45,619 - INFO - Scraping page 51 ...
+2025-12-01 12:52:45,628 - INFO - Info: Showing 2,501 to 2,550 of 3,356 entries
+2025-12-01 12:52:45,660 - INFO - Found 50 rows on this page
+2025-12-01 12:52:45,661 - INFO - Page 51: 50 records, total so far: 2550
+2025-12-01 12:52:46,196 - INFO - Scraping page 52 ...
+2025-12-01 12:52:46,206 - INFO - Info: Showing 2,551 to 2,600 of 3,356 entries
+2025-12-01 12:52:46,240 - INFO - Found 50 rows on this page
+2025-12-01 12:52:46,242 - INFO - Page 52: 50 records, total so far: 2600
+2025-12-01 12:52:46,775 - INFO - Scraping page 53 ...
+2025-12-01 12:52:46,785 - INFO - Info: Showing 2,601 to 2,650 of 3,356 entries
+2025-12-01 12:52:46,817 - INFO - Found 50 rows on this page
+2025-12-01 12:52:46,819 - INFO - Page 53: 50 records, total so far: 2650
+2025-12-01 12:52:47,863 - INFO - Scraping page 54 ...
+2025-12-01 12:52:47,871 - INFO - Info: Showing 2,651 to 2,700 of 3,356 entries
+2025-12-01 12:52:47,901 - INFO - Found 50 rows on this page
+2025-12-01 12:52:47,903 - INFO - Page 54: 50 records, total so far: 2700
+2025-12-01 12:52:48,432 - INFO - Scraping page 55 ...
+2025-12-01 12:52:48,445 - INFO - Info: Showing 2,701 to 2,750 of 3,356 entries
+2025-12-01 12:52:48,482 - INFO - Found 50 rows on this page
+2025-12-01 12:52:48,483 - INFO - Page 55: 50 records, total so far: 2750
+2025-12-01 12:52:49,024 - INFO - Scraping page 56 ...
+2025-12-01 12:52:49,034 - INFO - Info: Showing 2,751 to 2,800 of 3,356 entries
+2025-12-01 12:52:49,061 - INFO - Found 50 rows on this page
+2025-12-01 12:52:49,063 - INFO - Page 56: 50 records, total so far: 2800
+2025-12-01 12:52:49,597 - INFO - Scraping page 57 ...
+2025-12-01 12:52:49,616 - INFO - Info: Showing 2,801 to 2,850 of 3,356 entries
+2025-12-01 12:52:49,653 - INFO - Found 50 rows on this page
+2025-12-01 12:52:49,654 - INFO - Page 57: 50 records, total so far: 2850
+2025-12-01 12:52:50,203 - INFO - Scraping page 58 ...
+2025-12-01 12:52:50,211 - INFO - Info: Showing 2,851 to 2,900 of 3,356 entries
+2025-12-01 12:52:50,243 - INFO - Found 50 rows on this page
+2025-12-01 12:52:50,245 - INFO - Page 58: 50 records, total so far: 2900
+2025-12-01 12:52:50,779 - INFO - Scraping page 59 ...
+2025-12-01 12:52:50,789 - INFO - Info: Showing 2,901 to 2,950 of 3,356 entries
+2025-12-01 12:52:50,818 - INFO - Found 50 rows on this page
+2025-12-01 12:52:50,819 - INFO - Page 59: 50 records, total so far: 2950
+2025-12-01 12:52:51,860 - INFO - Scraping page 60 ...
+2025-12-01 12:52:51,869 - INFO - Info: Showing 2,951 to 3,000 of 3,356 entries
+2025-12-01 12:52:51,898 - INFO - Found 50 rows on this page
+2025-12-01 12:52:51,900 - INFO - Page 60: 50 records, total so far: 3000
+2025-12-01 12:52:52,434 - INFO - Scraping page 61 ...
+2025-12-01 12:52:52,444 - INFO - Info: Showing 3,001 to 3,050 of 3,356 entries
+2025-12-01 12:52:52,479 - INFO - Found 50 rows on this page
+2025-12-01 12:52:52,480 - INFO - Page 61: 50 records, total so far: 3050
+2025-12-01 12:52:53,013 - INFO - Scraping page 62 ...
+2025-12-01 12:52:53,023 - INFO - Info: Showing 3,051 to 3,100 of 3,356 entries
+2025-12-01 12:52:53,053 - INFO - Found 50 rows on this page
+2025-12-01 12:52:53,055 - INFO - Page 62: 50 records, total so far: 3100
+2025-12-01 12:52:53,585 - INFO - Scraping page 63 ...
+2025-12-01 12:52:53,596 - INFO - Info: Showing 3,101 to 3,150 of 3,356 entries
+2025-12-01 12:52:53,631 - INFO - Found 50 rows on this page
+2025-12-01 12:52:53,634 - INFO - Page 63: 50 records, total so far: 3150
+2025-12-01 12:52:54,164 - INFO - Scraping page 64 ...
+2025-12-01 12:52:54,175 - INFO - Info: Showing 3,151 to 3,200 of 3,356 entries
+2025-12-01 12:52:54,206 - INFO - Found 50 rows on this page
+2025-12-01 12:52:54,207 - INFO - Page 64: 50 records, total so far: 3200
+2025-12-01 12:52:55,245 - INFO - Scraping page 65 ...
+2025-12-01 12:52:55,255 - INFO - Info: Showing 3,201 to 3,250 of 3,356 entries
+2025-12-01 12:52:55,288 - INFO - Found 50 rows on this page
+2025-12-01 12:52:55,290 - INFO - Page 65: 50 records, total so far: 3250
+2025-12-01 12:52:55,824 - INFO - Scraping page 66 ...
+2025-12-01 12:52:55,835 - INFO - Info: Showing 3,251 to 3,300 of 3,356 entries
+2025-12-01 12:52:55,869 - INFO - Found 50 rows on this page
+2025-12-01 12:52:55,871 - INFO - Page 66: 50 records, total so far: 3300
+2025-12-01 12:52:56,405 - INFO - Scraping page 67 ...
+2025-12-01 12:52:56,415 - INFO - Info: Showing 3,301 to 3,350 of 3,356 entries
+2025-12-01 12:52:56,449 - INFO - Found 50 rows on this page
+2025-12-01 12:52:56,451 - INFO - Page 67: 50 records, total so far: 3350
+2025-12-01 12:52:56,988 - INFO - Scraping page 68 ...
+2025-12-01 12:52:56,996 - INFO - Info: Showing 3,351 to 3,356 of 3,356 entries
+2025-12-01 12:52:57,021 - INFO - Found 6 rows on this page
+2025-12-01 12:52:57,021 - INFO - Page 68: 6 records, total so far: 3356
+2025-12-01 12:52:57,029 - INFO - Next button is disabled – reached last page.
+2025-12-01 12:52:57,029 - INFO - Total records scraped from all pages: 3356
+2025-12-01 12:52:59,138 - INFO - Browser closed
+2025-12-01 12:52:59,139 - INFO - Inserting 3356 records into database...
+2025-12-01 12:53:00,236 - INFO - ============================================================
+2025-12-01 12:53:00,236 - INFO - Scraping Complete!
+2025-12-01 12:53:00,236 - INFO - Total scraped: 3356
+2025-12-01 12:53:00,236 - INFO - Inserted: 0
+2025-12-01 12:53:00,236 - INFO - Skipped (duplicates): 3356
+2025-12-01 12:53:00,236 - INFO - ============================================================
+2025-12-01 12:53:00,236 - INFO - Database connection closed
